@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF8F4">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Good Days">
+<meta name="application-name" content="More Good Days">
+<meta name="description" content="More Good Days · Nov 28–29 · near Snoqualmie. Hand-picked each week: toddler-friendly, short drives, real food nearby.">
+<title>More Good Days · Nov 28–29</title>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
+<style>
+:root{--bg:#FAF8F4;--card:#FFF;--line:#ECE6DC;--ink:#23201C;--muted:#6E675E;--soft:#9A9288;--acc:#1B5E4A;--accbg:#EEF4F1;--heart:#D9776B}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.w{max-width:600px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 20px 56px}
+.top{margin:0 0 22px;position:relative}
+.gear{position:absolute;top:-12px;right:-12px;width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer;color:var(--soft);display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}
+.gear svg{display:block}
+.gear:active{color:var(--muted)}
+.gear:focus-visible{outline:2px solid var(--line);outline-offset:-6px;border-radius:8px}
+.top .kick{padding-right:44px}
+.sheet{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.sheet-bg{position:absolute;inset:0;background:rgba(35,32,28,.35)}
+.sheet-card{position:relative;background:var(--bg);width:100%;max-width:600px;max-height:88vh;overflow:auto;-webkit-overflow-scrolling:touch;border-radius:20px 20px 0 0;padding:20px 20px max(24px,env(safe-area-inset-bottom));box-shadow:0 -8px 30px rgba(0,0,0,.12);animation:up .22s ease}
+@keyframes up{from{transform:translateY(24px);opacity:.6}to{transform:none;opacity:1}}
+.sheet-top{display:flex;justify-content:space-between;align-items:center;margin:0 0 4px}
+.sheet-top h2{margin:0;font:700 22px/1.2 Georgia,serif;letter-spacing:0;text-transform:none;color:var(--ink)}
+.sheet-x{width:34px;height:34px;border:0;background:var(--line);border-radius:999px;color:var(--muted);font-size:14px;cursor:pointer}
+.hx{font-size:15px;line-height:1.5;color:var(--muted);margin:6px 0 4px}
+.hk{padding:14px 0 0}
+.hk label,.hk .kl{display:block;font:600 13px -apple-system,Arial,sans-serif;color:var(--soft);margin:0 0 7px;letter-spacing:.02em}
+.seg{display:flex;background:var(--line);border-radius:12px;padding:3px;gap:3px}
+.seg button{flex:1;min-height:42px;border:0;background:none;border-radius:9px;font:600 15px -apple-system,Arial,sans-serif;color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.seg button[aria-checked="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.seg button:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+.hk input{width:100%;box-sizing:border-box;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:10px 12px;font:16px -apple-system,Arial,sans-serif;color:var(--ink)}
+.hk input:focus{outline:2px solid var(--acc);outline-offset:-1px;border-color:transparent}
+.save{display:block;width:100%;min-height:48px;margin:18px 0 0;border:0;border-radius:12px;background:var(--acc);color:#fff;font:600 16px -apple-system,Arial,sans-serif;cursor:pointer}
+.save:active{opacity:.85}
+.hsaved{font-size:14px;color:var(--acc);margin:10px 0 0;min-height:20px;text-align:center}
+.gl2 a{color:var(--acc);font-weight:600}
+.hs-src{color:var(--acc);font-size:14px;font-weight:600}
+@media (min-width:700px){.sheet{align-items:center}.sheet-card{border-radius:20px}}
+.kick{font:600 12px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin:0 0 10px}
+h1{font:700 28px/1.15 Georgia,"Times New Roman",serif;margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:14px;margin:0}
+.tag{color:var(--soft);font-size:13px;margin:4px 0 0}
+.nav{margin:12px 0 0;font-size:14px;display:flex;gap:16px}
+.nav a{color:var(--acc);font-weight:600}
+.intro{color:var(--muted);font-size:15px;margin:0 0 24px}
+h2{font:600 13px/1 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:32px 0 12px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 16px}
+/* weather */
+.wx2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;padding:14px 16px}
+.wx2 .d{font:600 15px/1.2 Georgia,serif;margin:0 0 8px}
+.wx2 .d span{font:400 13px -apple-system,Arial,sans-serif;color:var(--soft);margin-left:4px}
+.wx2 .s{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}
+.wx2 .e{font-size:22px;line-height:1}
+.wx2 .l{font-size:12px;color:var(--soft)}
+.wx2 .c{font-size:14px;font-weight:600;line-height:1.3}
+.wx2 .n{font-size:13px;color:var(--muted)}
+.upd{font-size:12px;color:var(--soft);margin:8px 2px 0}
+/* plans count + restore */
+.rs{margin:2px 2px 0;text-align:center}
+.rs .done{font-size:13px;color:var(--soft);margin:0 0 6px}
+.rs button{background:none;border:0;padding:4px 0;font-size:13px;color:var(--soft);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cd{position:relative}
+.no{font:400 15px Georgia,serif;color:var(--soft);margin-right:8px}
+.cd h3{padding-right:76px}
+.ca{position:absolute;top:5px;right:5px;z-index:1;display:flex;align-items:center}
+.cx button{font:600 13px -apple-system,Arial,sans-serif;cursor:pointer;border-radius:999px}
+.cx-x{width:44px;height:44px;border:0;background:transparent;color:var(--soft);font-size:15px!important;line-height:44px;padding:0;-webkit-tap-highlight-color:transparent}
+.cx-x:active{color:var(--muted)}
+.hrt{width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer;color:var(--soft);display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent}
+.hrt svg{display:block;transition:transform .15s ease}
+.hrt:active svg{transform:scale(.88)}
+.hrt[aria-pressed="true"]{color:var(--heart)}
+.hrt[aria-pressed="true"] path{fill:var(--heart);fill-opacity:.85}
+.hrt:focus-visible,.cx-x:focus-visible{outline:2px solid var(--line);outline-offset:-6px;border-radius:10px}
+.ca.arm .hrt,.cd.fav .cx{display:none}
+#favh{margin-top:28px}
+.cx-q{display:inline-flex;gap:6px;background:var(--card);padding-left:6px;margin:0 7px 0 0;box-shadow:-14px 0 12px var(--card)}
+.cx-q[hidden]{display:none}
+.cx-yes{border:0;background:#D93A3A;color:#fff;padding:6px 12px}
+.cx-no{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:5px 12px}
+.gone{opacity:0;margin-top:0!important;margin-bottom:0!important;padding-top:0!important;padding-bottom:0!important;border-width:0!important}
+.anim{overflow:hidden;transition:height .28s ease,opacity .2s ease,margin .28s ease,padding .28s ease}
+.toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);background:#23201C;color:#fff;border-radius:999px;padding:8px 8px 8px 18px;font-size:14px;display:flex;gap:14px;align-items:center;box-shadow:0 6px 24px rgba(0,0,0,.18);z-index:9;max-width:calc(100% - 32px)}
+.toast[hidden]{display:none}
+.toast button{background:transparent;border:0;color:#9FD9C4;font:600 14px -apple-system,Arial,sans-serif;padding:6px 10px;cursor:pointer}
+/* idea cards */
+.cd{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 6px;margin:0 0 14px;scroll-margin-top:16px}
+.cd h3{font:700 20px/1.25 Georgia,serif;margin:0}
+.cd h3 a:active{color:var(--acc)}
+.town{font-size:13px;color:var(--soft);margin:3px 0 0}
+.hook{font-size:15px;margin:10px 0 0}
+.sugg{font-size:13px;font-style:italic;color:var(--soft);margin:6px 0 0}
+.why{font-size:14px;color:var(--muted);margin:12px 0 0}
+.why b{color:var(--ink);font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted);margin:12px 0 0}
+.meta span{overflow-wrap:anywhere}
+.rain{font-size:14px;color:var(--ink);background:var(--accbg);border-radius:10px;padding:10px 12px;margin:14px 0 0}
+.rain b{color:var(--acc);font-weight:600}
+details{border-top:1px solid var(--line);margin:14px -18px 0;padding:0 18px}
+details+details{margin-top:0}
+summary{list-style:none;cursor:pointer;padding:13px 0;font-size:14px;font-weight:600;color:var(--acc);display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";width:7px;height:7px;border-right:2px solid var(--soft);border-bottom:2px solid var(--soft);transform:rotate(45deg);margin:-4px 4px 0 0;transition:transform .15s}
+details[open] summary:after{transform:rotate(-135deg);margin-top:4px}
+summary .q{font-weight:400;color:var(--soft);margin-left:auto;margin-right:12px;font-size:13px}
+.dt{font-size:14px;color:var(--muted);padding:0 0 14px}
+.dt p{margin:0 0 10px}
+.dt b{color:var(--ink);font-weight:600}
+.fa{font-size:13px;color:var(--soft);margin:0 0 6px}
+.fr{padding:9px 0;border-top:1px solid var(--line)}
+.fr:first-of-type{border-top:0}
+.fr .h{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.fr .h a{font-weight:600;color:var(--ink);font-size:15px;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.fr .r{font-size:13px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.fr .k{font-size:13px;color:var(--muted);margin-top:2px}
+.fr .x{font-size:13px;color:var(--soft);margin-top:2px}
+.tl{font:600 11px/1 -apple-system,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:14px 0 2px}
+.lst{margin:0;padding:0;list-style:none}
+.lst li{padding:12px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.lst li:first-child{border-top:0}
+details.src{margin:32px 0 0;padding:0 2px;border-top:1px solid var(--line)}
+details.src summary{color:var(--muted);font-weight:500;font-size:13px}
+.sg{padding:8px 0;border-top:1px solid var(--line);font-size:13px;line-height:1.7}
+.sg:first-child{border-top:0}
+.st2{font:600 11px/1.4 -apple-system,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.sg a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.nw2{display:inline-block;font:600 10px/1 -apple-system,Arial,sans-serif;color:var(--acc);background:var(--accbg);border-radius:999px;padding:2px 6px;vertical-align:1px}
+.ft{margin:24px 0 0;text-align:center;font-size:12px;color:var(--soft)}
+.ft a{color:var(--acc)}
+@media (max-width:359px){.wx2{grid-template-columns:1fr}.w{padding-left:14px;padding-right:14px}}
+</style>
+</head>
+<body>
+<div class="w">
+<header class="top">
+<button type="button" class="gear" id="gear" aria-label="How we pick" aria-haspopup="dialog" aria-controls="how"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
+<p class="kick">More Good Days</p>
+<h1>Weekend Adventures — Nov 28–29</h1>
+<p class="sub">Nov 28–29 · near Snoqualmie</p>
+<p class="tag">Hand-picked each week: toddler-friendly, short drives, real food nearby.</p>
+<nav class="nav"><a href=".././">This weekend</a><a href="../archive.html">Archive</a></nav>
+</header>
+<h2 id="weather">Weather</h2><section class="panel wx2" aria-label="Weekend weather"><div><div class="d">Saturday<span>Nov 28</span></div><div class="s"><div class="e" aria-hidden="true">☀️</div><div><div class="l">Morning 9–12</div><div class="c">Sunny</div><div class="n">42–49°F · 7% rain</div></div></div><div class="s"><div class="e" aria-hidden="true">☁️</div><div><div class="l">Afternoon 3–7</div><div class="c">Cloudy</div><div class="n">40–47°F · 16% rain</div></div></div></div><div><div class="d">Sunday<span>Nov 29</span></div><div class="s"><div class="e" aria-hidden="true">🌦️</div><div><div class="l">Morning 9–12</div><div class="c">Showers</div><div class="n">42–43°F · 38% rain</div></div></div><div class="s"><div class="e" aria-hidden="true">🌦️</div><div><div class="l">Afternoon 3–7</div><div class="c">Showers</div><div class="n">43°F · 56% rain</div></div></div></div></section><p class="upd">Forecast updated Wed Nov 25, 8:04 PM PT · Open-Meteo</p>
+<h2 id="favh" hidden>Your favorites</h2>
+<div id="favs"></div>
+<h2 id="plans">Plans · <span id="left">10</span></h2>
+<div id="plist"><article class="cd" id="idea-1" data-n="1" data-k="santa-and-the-newfoundland-tree-pull-dogs-at-trinity-tree">
+<div class="ca"><button type="button" class="hrt" aria-pressed="false" aria-label="Favorite Santa and the Newfoundland tree-pull dogs at Trinity Tree Farm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="none" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></button><div class="cx" data-k="santa-and-the-newfoundland-tree-pull-dogs-at-trinity-tree"><button type="button" class="cx-x" aria-label="Clear Santa and the Newfoundland tree-pull dogs at Trinity Tree Farm">✕</button><span class="cx-q" hidden><button type="button" class="cx-yes" aria-label="Confirm clear Santa and the Newfoundland tree-pull dogs at Trinity Tree Farm">Clear</button><button type="button" class="cx-no" aria-label="Keep Santa and the Newfoundland tree-pull dogs at Trinity Tree Farm">Keep</button></span></div></div>
+<h3><span class="no">1</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Santa%20and%20the%20Newfoundland%20tree-pull%20dogs%20at%20Trinity%20Tree%20Farm%2C%20Issaquah%2C%20WA" target="_blank" rel="noopener noreferrer">Santa and the Newfoundland tree-pull dogs at Trinity Tree Farm</a></h3>
+<div class="town">Issaquah (May Valley)</div>
+<p class="hook">Free photos with Santa Saturday 10–noon, plus the Newfoundland Club&#x27;s big tree-pulling dogs from 11 to 3. Fire pits, a 1955 fire engine, a log cabin gift shop and a holiday café.</p>
+<div class="meta"><span>🚗 ~30 min</span><span>🕙 Sat–Sun 8–5</span><span>Free to visit</span></div>
+<p class="sugg">Good for: Morning · ~1–1.5 hrs</p>
+<p class="why"><b>Details:</b> Saturday morning looks dry, and this is the best pre-nap combo of the weekend: Santa and giant fluffy dogs hauling trees in the same hour. Get there around 10 so Santa&#x27;s line is short, then grab a tree if you want one.</p>
+<div class="rain"><b>☔ Rain plan</b> · Mostly outdoors; the gift shop and fire pits help if it&#x27;s chilly.</div>
+<details class="gtk"><summary>Good to know</summary><div class="dt"><p><b>What to bring.</b> Your own camera for Santa (no paid photos). Cash, Visa or Mastercard only. Saws, loading help and tie-down are free.</p><p><b>Hours note.</b> Santa is Sat 10–noon and Sun 11–1 only. The dogs come Saturday only, 11–3; donations to the club are welcome.</p><p class="gl2"><a href="https://www.trinitytreefarm.com/christmas-tree-farm" target="_blank" rel="noopener noreferrer">Trinity Tree Farm season info ↗</a></p></div></details>
+<details><summary>Eat nearby<span class="q">4 meals · 1 treat</span></summary><div class="dt"><div class="fa">On the farm + Issaquah</div><div class=tl>Meals</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Trinity%20Holiday%20Caf%C3%A9%2C%20Issaquah%2C%20WA" target="_blank" rel="noopener noreferrer">Trinity Holiday Café (on the farm)</a></div><div class="k">Breakfast, lunch and a full espresso bar from Tall Chef catering on weekends.</div><div class="x">Easiest lunch before nap without moving the car; take-and-bake pot pies for dinner.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=1875%20NW%20Poplar%20Way%2C%20Issaquah%2C%20WA%2098027" target="_blank" rel="noopener noreferrer">Formula Brewing</a></div><div class="k">Issaquah brewpub with a full food menu, near Gilman Blvd.</div><div class="x">Kids welcome inside and out (supervised). Sat 11:30–10, Sun 11:30–9.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=185%20Front%20St%20N%2C%20Issaquah%2C%20WA%2098027" target="_blank" rel="noopener noreferrer">Levitate Gastropub</a></div><div class="k">Front Street gastropub with weekend brunch.</div><div class="x">Weekend brunch 10–2 with Nutella or PB&amp;J crêpes for kids.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=30%20Front%20St%20S%2C%20Issaquah%2C%20WA%2098027" target="_blank" rel="noopener noreferrer">Flying Pie Pizzeria</a></div><div class="k">Downtown Issaquah pizza by the pie.</div><div class="x">Easy shared pies for an early lunch or dinner.</div></div><div class=tl>Treats</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=255%20NE%20Gilman%20Blvd%2C%20Issaquah%2C%20WA%2098027" target="_blank" rel="noopener noreferrer">Boehm&#x27;s Candies</a></div><div class="k">Issaquah&#x27;s old-school chocolate shop.</div><div class="x">A chocolate stop on the way home.</div></div></div></details>
+</article><article class="cd" id="idea-2" data-n="2" data-k="christmas-creek-tree-farm-regular-season">
+<div class="ca"><button type="button" class="hrt" aria-pressed="false" aria-label="Favorite Christmas Creek Tree Farm, regular season"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="none" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></button><div class="cx" data-k="christmas-creek-tree-farm-regular-season"><button type="button" class="cx-x" aria-label="Clear Christmas Creek Tree Farm, regular season">✕</button><span class="cx-q" hidden><button type="button" class="cx-yes" aria-label="Confirm clear Christmas Creek Tree Farm, regular season">Clear</button><button type="button" class="cx-no" aria-label="Keep Christmas Creek Tree Farm, regular season">Keep</button></span></div></div>
+<h3><span class="no">2</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Christmas%20Creek%20Tree%20Farm%2C%20regular%20season%2C%20North%20Bend%2C%20WA" target="_blank" rel="noopener noreferrer">Christmas Creek Tree Farm, regular season</a></h3>
+<div class="town">North Bend (Exit 34)</div>
+<p class="hook">The Valley&#x27;s biggest choose-and-cut farm opens full days this weekend: fire pits, free hot cider and candy canes, a hayride, cocoa and North Bend Bakery treats.</p>
+<div class="meta"><span>🚗 ~15–20 min</span><span>🕙 Sat–Sun 9–4</span><span>Free to visit</span></div>
+<p class="sugg">Good for: Morning · ~1–1.5 hrs</p>
+<p class="why"><b>Details:</b> The closest tree farm to home. Last weekend it was noon–4 only; now it opens at 9, so Saturday morning works before nap. Rows of trees to run through, a hayride and a fire to warm up by.</p>
+<div class="rain"><b>☔ Rain plan</b> · Mostly outdoors; gift shop and fire pits to warm up. Better on Saturday than showery Sunday.</div>
+<details class="gtk"><summary>Good to know</summary><div class="dt"><p><b>What to bring.</b> Saws and twine are provided. Dogs welcome on leash (not in the gift shop).</p><p><b>Hours note.</b> Closes at 4 PM and stays open December weekends until trees sell out.</p><p class="gl2"><a href="https://www.christmascreektreefarm.com/" target="_blank" rel="noopener noreferrer">Christmas Creek Tree Farm ↗</a></p></div></details>
+<details><summary>Eat nearby<span class="q">4 meals · 2 treats</span></summary><div class="dt"><div class="fa">North Bend / Exit 31–32</div><div class=tl>Meals</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=14303%20436th%20Ave%20SE%2C%20North%20Bend%2C%20WA%2098045" target="_blank" rel="noopener noreferrer">South Fork (North Bend)</a></div><div class="k">Café, bar and beer garden off I-90 Exit 32 with a scratch kitchen, kids&#x27; menu, 20 PNW taps and espresso.</div><div class="x">Kids&#x27; play area, covered sandbox and open fields; heated covered tent if it rains. Open Sat–Sun 8 AM–9 PM, weekend brunch until 1. Walk-ins only.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Twede%27s%20Cafe%2C%20North%20Bend%2C%20WA" target="_blank" rel="noopener noreferrer">Twede&#x27;s Cafe</a></div><div class="k">The Twin Peaks diner for cherry pie, coffee and big breakfasts.</div><div class="x">Booths and all-day breakfast; pie doubles as dessert.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Cascadia%20Pizza%20Co.%2C%20North%20Bend%2C%20WA" target="_blank" rel="noopener noreferrer">Cascadia Pizza Co.</a></div><div class="k">Handmade thin-crust pies from a downtown North Bend trailer.</div><div class="x">Fast hot food to take home after the farm.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=8086%20Railroad%20Ave%20SE%2C%20Snoqualmie%2C%20WA%2098065" target="_blank" rel="noopener noreferrer">Sigillo Cellars (Snoqualmie)</a></div><div class="k">Snoqualmie winery and kitchen on Railroad Ave.</div><div class="x">Kids of any age welcome (they count toward the party size and stay seated with you). No play area. Sat noon–10, Sun noon–5.</div></div><div class=tl>Treats</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Scott%27s%20Dairy%20Freeze%2C%20North%20Bend%2C%20WA" target="_blank" rel="noopener noreferrer">Scott&#x27;s Dairy Freeze</a></div><div class="k">North Bend burger and soft-serve stand.</div><div class="x">Soft-serve to get muddy boots back in the car.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Friends%20%26%20Co%20Ice%20Cream%2C%20North%20Bend%2C%20WA" target="_blank" rel="noopener noreferrer">Friends &amp; Co Ice Cream</a></div><div class="k">Indoor scoop shop in downtown North Bend.</div><div class="x">Indoor scoops if it&#x27;s cold; Sat opens noon.</div></div></div></details>
+</article><article class="cd" id="idea-3" data-n="3" data-k="issaquah-reindeer-festival-at-cougar-mountain-zoo">
+<div class="ca"><button type="button" class="hrt" aria-pressed="false" aria-label="Favorite Issaquah Reindeer Festival at Cougar Mountain Zoo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="none" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></button><div class="cx" data-k="issaquah-reindeer-festival-at-cougar-mountain-zoo"><button type="button" class="cx-x" aria-label="Clear Issaquah Reindeer Festival at Cougar Mountain Zoo">✕</button><span class="cx-q" hidden><button type="button" class="cx-yes" aria-label="Confirm clear Issaquah Reindeer Festival at Cougar Mountain Zoo">Clear</button><button type="button" class="cx-no" aria-label="Keep Issaquah Reindeer Festival at Cougar Mountain Zoo">Keep</button></span></div></div>
+<h3><span class="no">3</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Issaquah%20Reindeer%20Festival%20at%20Cougar%20Mountain%20Zoo%2C%20Issaquah%2C%20WA" target="_blank" rel="noopener noreferrer">Issaquah Reindeer Festival at Cougar Mountain Zoo</a></h3>
+<div class="town">Issaquah (Cougar Mountain)</div>
+<p class="hook">Real reindeer at the zoo&#x27;s Santa&#x27;s House and Reindeer Farm, plus Santa himself, opening weekend of the holiday season.</p>
+<div class="meta"><span>🚗 ~25 min</span><span>🕙 Sat–Sun 10:30–4</span><span>Timed-entry tickets about $19.50–$22.50 online</span></div>
+<p class="sugg">Good for: Morning · ~1.5 hrs</p>
+<p class="why"><b>Details:</b> A reindeer up close is a big deal for a 4-year-old, and the zoo is small enough for a 2-year-old to walk. Go at 10:30 on Saturday while it&#x27;s dry, see Santa, and be home for nap.</p>
+<div class="rain"><b>☔ Rain plan</b> · Outdoor zoo; pick Saturday if you can.</div>
+<details class="gtk"><summary>Good to know</summary><div class="dt"><p><b>Hours note.</b> Pre-buy timed tickets online to save on walk-up prices. Santa is out 10:30–4 with a 1–1:30 break.</p><p class="gl2"><a href="https://www.cougarmountainzoo.org/issaquah-reindeer-festival/" target="_blank" rel="noopener noreferrer">Issaquah Reindeer Festival ↗</a></p></div></details>
+<details><summary>Eat nearby<span class="q">3 meals · 1 treat</span></summary><div class="dt"><div class="fa">Issaquah (Gilman Blvd / downtown)</div><div class=tl>Meals</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=1875%20NW%20Poplar%20Way%2C%20Issaquah%2C%20WA%2098027" target="_blank" rel="noopener noreferrer">Formula Brewing</a></div><div class="k">Issaquah brewpub with a full food menu, near Gilman Blvd.</div><div class="x">Kids welcome inside and out (supervised). Sat 11:30–10, Sun 11:30–9.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=185%20Front%20St%20N%2C%20Issaquah%2C%20WA%2098027" target="_blank" rel="noopener noreferrer">Levitate Gastropub</a></div><div class="k">Front Street gastropub with weekend brunch.</div><div class="x">Weekend brunch 10–2 with Nutella or PB&amp;J crêpes for kids.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=30%20Front%20St%20S%2C%20Issaquah%2C%20WA%2098027" target="_blank" rel="noopener noreferrer">Flying Pie Pizzeria</a></div><div class="k">Downtown Issaquah pizza by the pie.</div><div class="x">Easy shared pies for an early lunch or dinner.</div></div><div class=tl>Treats</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=255%20NE%20Gilman%20Blvd%2C%20Issaquah%2C%20WA%2098027" target="_blank" rel="noopener noreferrer">Boehm&#x27;s Candies</a></div><div class="k">Issaquah&#x27;s old-school chocolate shop.</div><div class="x">A chocolate stop on the way home.</div></div></div></details>
+</article><article class="cd" id="idea-4" data-n="4" data-k="garden-dlights-opening-weekend">
+<div class="ca"><button type="button" class="hrt" aria-pressed="false" aria-label="Favorite Garden d&#x27;Lights opening weekend"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="none" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></button><div class="cx" data-k="garden-dlights-opening-weekend"><button type="button" class="cx-x" aria-label="Clear Garden d&#x27;Lights opening weekend">✕</button><span class="cx-q" hidden><button type="button" class="cx-yes" aria-label="Confirm clear Garden d&#x27;Lights opening weekend">Clear</button><button type="button" class="cx-no" aria-label="Keep Garden d&#x27;Lights opening weekend">Keep</button></span></div></div>
+<h3><span class="no">4</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Garden%20d%27Lights%20opening%20weekend%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Garden d&#x27;Lights opening weekend</a></h3>
+<div class="town">Bellevue (Bellevue Botanical Garden)</div>
+<p class="hook">Over half a million lights shaped like flowers, birds, animals and waterfalls along the garden paths. The 32nd year opens Saturday.</p>
+<div class="meta"><span>🚗 ~30 min</span><span>🕙 Sat–Sun 4:30–9:30</span><span>$10 per person 11 and up</span></div>
+<p class="sugg">Good for: Afternoon · ~1 hr</p>
+<p class="why"><b>Details:</b> The big after-nap outing for Saturday: both kids get in free, and a 4:30 or 5 entry has you home by bedtime. It&#x27;s about an hour of walking, so it&#x27;s easy for little legs.</p>
+<div class="rain"><b>☔ Rain plan</b> · Outdoor paths; Saturday evening looks dry, Sunday has showers.</div>
+<details class="gtk"><summary>Good to know</summary><div class="dt"><p><b>What to bring.</b> Download the garden&#x27;s scavenger hunt before you go (ParentMap tip).</p><p><b>Hours note.</b> Tickets are online only, date- and time-specific, with a 30-minute entry window. None sold at the gate.</p><p class="gl2"><a href="https://bellevuebotanical.org/garden-dlights/" target="_blank" rel="noopener noreferrer">Garden d&#x27;Lights tickets ↗</a></p></div></details>
+<details><summary>Eat nearby<span class="q">3 meals · 2 treats</span></summary><div class="dt"><div class="fa">Bellevue (Wilburton / Spring District / downtown)</div><div class=tl>Meals</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=12190%20NE%20District%20Way%2C%20Bellevue%2C%20WA%2098005" target="_blank" rel="noopener noreferrer">Bellevue Brewing (Spring District)</a></div><div class="k">Spring District brewpub with pub fare and a big outdoor beer garden.</div><div class="x">Kid friendly: under-21s allowed in the restaurant and patio (not the bar). Opens 11:30; Sat to 10, Sun to 9. 4 hrs free garage parking.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Din%20Tai%20Fung%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Din Tai Fung (Lincoln Square)</a></div><div class="k">Xiao long bao and Taiwanese dumplings and noodles.</div><div class="x">Share noodles and buns; reserve or expect a wait.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Cielo%20Cocina%20Mexicana%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Cielo Cocina Mexicana</a></div><div class="k">Made-in-house Mexican plates near downtown Bellevue.</div><div class="x">Family sit-down with shareable plates.</div></div><div class=tl>Treats</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Molly%20Moon%27s%20Homemade%20Ice%20Cream%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Molly Moon&#x27;s Homemade Ice Cream (downtown Bellevue)</a></div><div class="k">Scratch-made scoops near Downtown Park.</div><div class="x">Opens noon; a treat walk near Downtown Park.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Yezi%20Coconut%20Dessert%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Yezi Coconut Dessert (Bellevue Square)</a></div><div class="k">Coconut desserts and jar puddings inside Bellevue Square.</div><div class="x">Good non-scoop dessert inside the mall.</div></div></div></details>
+</article><article class="cd" id="idea-5" data-n="5" data-k="santa-at-the-historic-shell-station-downtown-issaquah">
+<div class="ca"><button type="button" class="hrt" aria-pressed="false" aria-label="Favorite Santa at the Historic Shell Station, downtown Issaquah"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="none" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></button><div class="cx" data-k="santa-at-the-historic-shell-station-downtown-issaquah"><button type="button" class="cx-x" aria-label="Clear Santa at the Historic Shell Station, downtown Issaquah">✕</button><span class="cx-q" hidden><button type="button" class="cx-yes" aria-label="Confirm clear Santa at the Historic Shell Station, downtown Issaquah">Clear</button><button type="button" class="cx-no" aria-label="Keep Santa at the Historic Shell Station, downtown Issaquah">Keep</button></span></div></div>
+<h3><span class="no">5</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Santa%20at%20the%20Historic%20Shell%20Station%2C%20downtown%20Issaquah%2C%20Issaquah%2C%20WA" target="_blank" rel="noopener noreferrer">Santa at the Historic Shell Station, downtown Issaquah</a></h3>
+<div class="town">Issaquah (Front St)</div>
+<p class="hook">Santa and Mrs. Claus set up at the little restored Shell station on Front Street, then stroll the downtown shops in the afternoon.</p>
+<div class="meta"><span>🚗 ~20 min</span><span>🕙 Sat 10:30–1:30, Sun 11–2</span><span>Free to visit</span></div>
+<p class="sugg">Good for: Morning · ~45 min–1 hr</p>
+<p class="why"><b>Details:</b> A low-key Santa close to home with no ticket. Pair it with the reindeer at Cougar Mountain or brunch on Front Street and you&#x27;re done before nap.</p>
+<div class="rain"><b>☔ Rain plan</b> · Short outdoor stop; on a wet Sunday go straight to Santa and then inside for lunch.</div>
+<details class="gtk"><summary>Good to know</summary><div class="dt"><p><b>What to bring.</b> Your own camera on Sunday.</p><p><b>Hours note.</b> The Historically Hip Author Fair is also on Front St Sunday, noon–3 (at 628 Front St N), with books for all ages.</p><p class="gl2"><a href="https://downtownissaquah.com/events/" target="_blank" rel="noopener noreferrer">Downtown Issaquah events ↗</a></p></div></details>
+<details><summary>Eat nearby<span class="q">3 meals · 1 treat</span></summary><div class="dt"><div class="fa">Downtown Issaquah (Front St)</div><div class=tl>Meals</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=1875%20NW%20Poplar%20Way%2C%20Issaquah%2C%20WA%2098027" target="_blank" rel="noopener noreferrer">Formula Brewing</a></div><div class="k">Issaquah brewpub with a full food menu, near Gilman Blvd.</div><div class="x">Kids welcome inside and out (supervised). Sat 11:30–10, Sun 11:30–9.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=185%20Front%20St%20N%2C%20Issaquah%2C%20WA%2098027" target="_blank" rel="noopener noreferrer">Levitate Gastropub</a></div><div class="k">Front Street gastropub with weekend brunch.</div><div class="x">Weekend brunch 10–2 with Nutella or PB&amp;J crêpes for kids.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=30%20Front%20St%20S%2C%20Issaquah%2C%20WA%2098027" target="_blank" rel="noopener noreferrer">Flying Pie Pizzeria</a></div><div class="k">Downtown Issaquah pizza by the pie.</div><div class="x">Easy shared pies for an early lunch or dinner.</div></div><div class=tl>Treats</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=255%20NE%20Gilman%20Blvd%2C%20Issaquah%2C%20WA%2098027" target="_blank" rel="noopener noreferrer">Boehm&#x27;s Candies</a></div><div class="k">Issaquah&#x27;s old-school chocolate shop.</div><div class="x">A chocolate stop on the way home.</div></div></div></details>
+</article><article class="cd" id="idea-6" data-n="6" data-k="kidsquest-gingerbread-workshop-museum">
+<div class="ca"><button type="button" class="hrt" aria-pressed="false" aria-label="Favorite KidsQuest Gingerbread Workshop + museum"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="none" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></button><div class="cx" data-k="kidsquest-gingerbread-workshop-museum"><button type="button" class="cx-x" aria-label="Clear KidsQuest Gingerbread Workshop + museum">✕</button><span class="cx-q" hidden><button type="button" class="cx-yes" aria-label="Confirm clear KidsQuest Gingerbread Workshop + museum">Clear</button><button type="button" class="cx-no" aria-label="Keep KidsQuest Gingerbread Workshop + museum">Keep</button></span></div></div>
+<h3><span class="no">6</span><a href="https://www.google.com/maps/search/?api=1&amp;query=KidsQuest%20Gingerbread%20Workshop%20%2B%20museum%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">KidsQuest Gingerbread Workshop + museum</a></h3>
+<div class="town">Bellevue</div>
+<p class="hook">KidsQuest&#x27;s 18th-year gingerbread workshop at the Hyatt Regency Bellevue: 700 pounds of candy, buckets of frosting, and they handle the cleanup. The museum itself is open all weekend for a rainy Sunday.</p>
+<div class="meta"><span>🚗 ~30 min</span><span>🕙 Sat 10–12; museum Sat–Sun 9:30–5</span><span>Workshop $42 per house</span></div>
+<p class="sugg">Good for: Morning · ~2 hrs</p>
+<p class="why"><b>Details:</b> The 10 AM workshop is the right slot for naps, and one shared house works for the 2-year-old. On showery Sunday, the museum is the easy indoor morning.</p>
+<div class="rain"><b>☔ Rain plan</b> · Indoors.</div>
+<details class="gtk"><summary>Good to know</summary><div class="dt"><p><b>What to bring.</b> Candy is nut-free, but houses contain soy and wheat and may have traces of egg and milk.</p><p><b>Hours note.</b> Workshop seats sell out and aren&#x27;t guaranteed at the door, so buy ahead. Museum time slots are reserved online; the last entry gives 1.5 hrs before the 5 PM close.</p><p class="gl2"><a href="https://www.kidsquestmuseum.org/programs/gingerbread-events/" target="_blank" rel="noopener noreferrer">Gingerbread workshop tickets ↗</a></p></div></details>
+<details><summary>Eat nearby<span class="q">3 meals · 2 treats</span></summary><div class="dt"><div class="fa">Downtown Bellevue</div><div class=tl>Meals</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=12190%20NE%20District%20Way%2C%20Bellevue%2C%20WA%2098005" target="_blank" rel="noopener noreferrer">Bellevue Brewing (Spring District)</a></div><div class="k">Spring District brewpub with pub fare and a big outdoor beer garden.</div><div class="x">Kid friendly: under-21s allowed in the restaurant and patio (not the bar). Opens 11:30; Sat to 10, Sun to 9. 4 hrs free garage parking.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Din%20Tai%20Fung%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Din Tai Fung (Lincoln Square)</a></div><div class="k">Xiao long bao and Taiwanese dumplings and noodles.</div><div class="x">Share noodles and buns; reserve or expect a wait.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Cielo%20Cocina%20Mexicana%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Cielo Cocina Mexicana</a></div><div class="k">Made-in-house Mexican plates near downtown Bellevue.</div><div class="x">Family sit-down with shareable plates.</div></div><div class=tl>Treats</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Molly%20Moon%27s%20Homemade%20Ice%20Cream%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Molly Moon&#x27;s Homemade Ice Cream (downtown Bellevue)</a></div><div class="k">Scratch-made scoops near Downtown Park.</div><div class="x">Opens noon; a treat walk near Downtown Park.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Yezi%20Coconut%20Dessert%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Yezi Coconut Dessert (Bellevue Square)</a></div><div class="k">Coconut desserts and jar puddings inside Bellevue Square.</div><div class="x">Good non-scoop dessert inside the mall.</div></div></div></details>
+</article><article class="cd" id="idea-7" data-n="7" data-k="snowflake-lane-parade-santa-at-bellevue-square">
+<div class="ca"><button type="button" class="hrt" aria-pressed="false" aria-label="Favorite Snowflake Lane parade + Santa at Bellevue Square"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="none" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></button><div class="cx" data-k="snowflake-lane-parade-santa-at-bellevue-square"><button type="button" class="cx-x" aria-label="Clear Snowflake Lane parade + Santa at Bellevue Square">✕</button><span class="cx-q" hidden><button type="button" class="cx-yes" aria-label="Confirm clear Snowflake Lane parade + Santa at Bellevue Square">Clear</button><button type="button" class="cx-no" aria-label="Keep Snowflake Lane parade + Santa at Bellevue Square">Keep</button></span></div></div>
+<h3><span class="no">7</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Snowflake%20Lane%20parade%20%2B%20Santa%20at%20Bellevue%20Square%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Snowflake Lane parade + Santa at Bellevue Square</a></h3>
+<div class="town">Bellevue (Bellevue Way)</div>
+<p class="hook">Free nightly parade with toy drummers, dancers, floats, Santa and falling snow from 55+ snow machines. Santa photos are inside at the Snowflake Lane Factory.</p>
+<div class="meta"><span>🚗 ~30 min</span><span>🕙 Nightly 7 PM</span><span>Parade free</span></div>
+<p class="sugg">Good for: Afternoon · ~1.5 hrs</p>
+<p class="why"><b>Details:</b> It&#x27;s a late one for the 2-year-old, but an early dinner at Lincoln Square and a 7 PM parade is doable on a weekend. Santa inside the mall works any time if you skip the parade.</p>
+<div class="rain"><b>☔ Rain plan</b> · Parade is outdoors; Santa photos and dinner are inside.</div>
+<details class="gtk"><summary>Good to know</summary><div class="dt"><p><b>Parking &amp; passes.</b> Free parking in any Bellevue Collection garage.</p><p><b>Hours note.</b> Arrive early for a spot along the route. Santa photos take reservations on the Bellevue Collection site.</p><p class="gl2"><a href="https://bellevuecollection.com/snowflakelane/" target="_blank" rel="noopener noreferrer">Snowflake Lane ↗</a></p></div></details>
+<details><summary>Eat nearby<span class="q">3 meals · 2 treats</span></summary><div class="dt"><div class="fa">Downtown Bellevue (Lincoln Square / Bellevue Square)</div><div class=tl>Meals</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=12190%20NE%20District%20Way%2C%20Bellevue%2C%20WA%2098005" target="_blank" rel="noopener noreferrer">Bellevue Brewing (Spring District)</a></div><div class="k">Spring District brewpub with pub fare and a big outdoor beer garden.</div><div class="x">Kid friendly: under-21s allowed in the restaurant and patio (not the bar). Opens 11:30; Sat to 10, Sun to 9. 4 hrs free garage parking.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Din%20Tai%20Fung%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Din Tai Fung (Lincoln Square)</a></div><div class="k">Xiao long bao and Taiwanese dumplings and noodles.</div><div class="x">Share noodles and buns; reserve or expect a wait.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Cielo%20Cocina%20Mexicana%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Cielo Cocina Mexicana</a></div><div class="k">Made-in-house Mexican plates near downtown Bellevue.</div><div class="x">Family sit-down with shareable plates.</div></div><div class=tl>Treats</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Molly%20Moon%27s%20Homemade%20Ice%20Cream%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Molly Moon&#x27;s Homemade Ice Cream (downtown Bellevue)</a></div><div class="k">Scratch-made scoops near Downtown Park.</div><div class="x">Opens noon; a treat walk near Downtown Park.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Yezi%20Coconut%20Dessert%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Yezi Coconut Dessert (Bellevue Square)</a></div><div class="k">Coconut desserts and jar puddings inside Bellevue Square.</div><div class="x">Good non-scoop dessert inside the mall.</div></div></div></details>
+</article><article class="cd" id="idea-8" data-n="8" data-k="saada-chinese-cultural-winter-festival">
+<div class="ca"><button type="button" class="hrt" aria-pressed="false" aria-label="Favorite SAADA Chinese Cultural Winter Festival"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="none" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></button><div class="cx" data-k="saada-chinese-cultural-winter-festival"><button type="button" class="cx-x" aria-label="Clear SAADA Chinese Cultural Winter Festival">✕</button><span class="cx-q" hidden><button type="button" class="cx-yes" aria-label="Confirm clear SAADA Chinese Cultural Winter Festival">Clear</button><button type="button" class="cx-no" aria-label="Keep SAADA Chinese Cultural Winter Festival">Keep</button></span></div></div>
+<h3><span class="no">8</span><a href="https://www.google.com/maps/search/?api=1&amp;query=SAADA%20Chinese%20Cultural%20Winter%20Festival%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">SAADA Chinese Cultural Winter Festival</a></h3>
+<div class="town">Bellevue (Meydenbauer Center)</div>
+<p class="hook">Free two-day indoor festival with a Chinese cultural market, hands-on crafts and workshops, tea tasting, games and live traditional music.</p>
+<div class="meta"><span>🚗 ~30 min</span><span>🕙 Sat–Sun 2–7</span><span>Free</span></div>
+<p class="sugg">Good for: Afternoon · ~1–1.5 hrs</p>
+<p class="why"><b>Details:</b> A free indoor after-nap outing for showery Sunday, with crafts the 4-year-old can do and music to watch. Easy to pair with Snowflake Lane at 7, a few blocks away.</p>
+<div class="rain"><b>☔ Rain plan</b> · Indoors.</div>
+<details class="gtk"><summary>Good to know</summary><div class="dt"><p><b>Hours note.</b> The Xiang-He Dance Theatre performance is Sun 6:30 PM and needs its own ticket.</p><p class="gl2"><a href="https://www.parentmap.com/calendar/saada-chinese-cultural-winter-festival/2026-11-28/" target="_blank" rel="noopener noreferrer">Festival details (ParentMap) ↗</a></p></div></details>
+<details><summary>Eat nearby<span class="q">3 meals · 2 treats</span></summary><div class="dt"><div class="fa">Downtown Bellevue</div><div class=tl>Meals</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=12190%20NE%20District%20Way%2C%20Bellevue%2C%20WA%2098005" target="_blank" rel="noopener noreferrer">Bellevue Brewing (Spring District)</a></div><div class="k">Spring District brewpub with pub fare and a big outdoor beer garden.</div><div class="x">Kid friendly: under-21s allowed in the restaurant and patio (not the bar). Opens 11:30; Sat to 10, Sun to 9. 4 hrs free garage parking.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Din%20Tai%20Fung%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Din Tai Fung (Lincoln Square)</a></div><div class="k">Xiao long bao and Taiwanese dumplings and noodles.</div><div class="x">Share noodles and buns; reserve or expect a wait.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Cielo%20Cocina%20Mexicana%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Cielo Cocina Mexicana</a></div><div class="k">Made-in-house Mexican plates near downtown Bellevue.</div><div class="x">Family sit-down with shareable plates.</div></div><div class=tl>Treats</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Molly%20Moon%27s%20Homemade%20Ice%20Cream%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Molly Moon&#x27;s Homemade Ice Cream (downtown Bellevue)</a></div><div class="k">Scratch-made scoops near Downtown Park.</div><div class="x">Opens noon; a treat walk near Downtown Park.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Yezi%20Coconut%20Dessert%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Yezi Coconut Dessert (Bellevue Square)</a></div><div class="k">Coconut desserts and jar puddings inside Bellevue Square.</div><div class="x">Good non-scoop dessert inside the mall.</div></div></div></details>
+</article><article class="cd" id="idea-9" data-n="9" data-k="winterfest-train-village-at-seattle-center">
+<div class="ca"><button type="button" class="hrt" aria-pressed="false" aria-label="Favorite Winterfest Train &amp; Village at Seattle Center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="none" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></button><div class="cx" data-k="winterfest-train-village-at-seattle-center"><button type="button" class="cx-x" aria-label="Clear Winterfest Train &amp; Village at Seattle Center">✕</button><span class="cx-q" hidden><button type="button" class="cx-yes" aria-label="Confirm clear Winterfest Train &amp; Village at Seattle Center">Clear</button><button type="button" class="cx-no" aria-label="Keep Winterfest Train &amp; Village at Seattle Center">Keep</button></span></div></div>
+<h3><span class="no">9</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Winterfest%20Train%20%26%20Village%20at%20Seattle%20Center%2C%20Seattle%2C%20WA" target="_blank" rel="noopener noreferrer">Winterfest Train &amp; Village at Seattle Center</a></h3>
+<div class="town">Seattle (Seattle Center Armory)</div>
+<p class="hook">A 50-year tradition: a big 19th-century model train and village inside the Armory. Kids can take a turn running the train, and there&#x27;s a scavenger hunt and free stage shows.</p>
+<div class="meta"><span>🚗 ~40–45 min</span><span>🕙 Daily 10–6</span><span>Free</span></div>
+<p class="sugg">Good for: Either · ~1 hr</p>
+<p class="why"><b>Details:</b> The farthest pick, but a sure hit with a train-loving 4-year-old, free, and all indoors for rainy Sunday. Lunch in the Armory food hall right beside it.</p>
+<div class="rain"><b>☔ Rain plan</b> · Indoors.</div>
+<details class="gtk"><summary>Good to know</summary><div class="dt"><p><b>Hours note.</b> Pick up a scavenger hunt sheet at the Train Station. The Seattle Christmas Market next door needs timed tickets (from $6.99; 6 and under free).</p><p class="gl2"><a href="https://www.seattlecenter.com/winterfest" target="_blank" rel="noopener noreferrer">Seattle Center Winterfest ↗</a></p></div></details>
+<details><summary>Eat nearby<span class="q">2 meals · 1 treat</span></summary><div class="dt"><div class="fa">Seattle Center</div><div class=tl>Meals</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=305%20Harrison%20St%2C%20Seattle%2C%20WA%2098109" target="_blank" rel="noopener noreferrer">Seattle Center Armory food hall</a></div><div class="k">Mix-and-match counters steps from the train.</div><div class="x">Easy lunch without going back outside. Vendors generally open about 11–7 Sat and 11–6 Sun.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=1050%20N%2034th%20St%2C%20Seattle%2C%20WA%2098103" target="_blank" rel="noopener noreferrer">Fremont Brewing Urban Beer Garden</a></div><div class="k">Fremont brewery with a big covered beer garden and snacks; outside food welcome.</div><div class="x">Kids always welcome. Open 11–10 Sat, 11–9 Sun. About 10 minutes away.</div></div><div class=tl>Treats</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Seattle%20Christmas%20Market%20treats%2C%20Seattle%2C%20WA" target="_blank" rel="noopener noreferrer">Seattle Christmas Market treats</a></div><div class="k">Sweet and savory stalls and hot chocolate at Fisher Pavilion next door.</div><div class="x">Needs a market ticket; kids 6 and under free.</div></div></div></details>
+</article><article class="cd" id="idea-10" data-n="10" data-k="kelsey-creek-farm">
+<div class="ca"><button type="button" class="hrt" aria-pressed="false" aria-label="Favorite Kelsey Creek Farm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path fill="none" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></button><div class="cx" data-k="kelsey-creek-farm"><button type="button" class="cx-x" aria-label="Clear Kelsey Creek Farm">✕</button><span class="cx-q" hidden><button type="button" class="cx-yes" aria-label="Confirm clear Kelsey Creek Farm">Clear</button><button type="button" class="cx-no" aria-label="Keep Kelsey Creek Farm">Keep</button></span></div></div>
+<h3><span class="no">10</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Kelsey%20Creek%20Farm%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Kelsey Creek Farm</a></h3>
+<div class="town">Bellevue</div>
+<p class="hook">A free little city farm with ponies, goats, sheep, cows, pigs, chickens, ducks and rabbits, inside a park with a playground and walking trails.</p>
+<div class="meta"><span>🚗 ~25–30 min</span><span>🕙 Animals 9–3</span><span>Free</span></div>
+<p class="sugg">Good for: Morning · ~1–1.5 hrs</p>
+<p class="why"><b>Details:</b> The easy, free, no-ticket morning: barnyard animals at toddler height, then the playground. A good pick for Saturday&#x27;s dry morning, or before the Garden d&#x27;Lights in the evening.</p>
+<div class="rain"><b>☔ Rain plan</b> · Outdoors; better Saturday.</div>
+<details class="gtk"><summary>Good to know</summary><div class="dt"><p><b>Parking &amp; passes.</b> Free lot on site plus street parking (watch for permit-only signs).</p><p><b>What to bring.</b> Snacks and water; nothing is sold on site. Leave pets home or on leash outside the barnyard.</p><p><b>Hours note.</b> The Holiday Barn Lighting is next Saturday, Dec 5.</p><p class="gl2"><a href="https://bellevuewa.gov/city-government/departments/parks/community-centers/kelsey-creek-farm/visiting-the-farm" target="_blank" rel="noopener noreferrer">Kelsey Creek Farm ↗</a></p></div></details>
+<details><summary>Eat nearby<span class="q">3 meals · 2 treats</span></summary><div class="dt"><div class="fa">Bellevue (Spring District / downtown)</div><div class=tl>Meals</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=12190%20NE%20District%20Way%2C%20Bellevue%2C%20WA%2098005" target="_blank" rel="noopener noreferrer">Bellevue Brewing (Spring District)</a></div><div class="k">Spring District brewpub with pub fare and a big outdoor beer garden.</div><div class="x">Kid friendly: under-21s allowed in the restaurant and patio (not the bar). Opens 11:30; Sat to 10, Sun to 9. 4 hrs free garage parking.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Din%20Tai%20Fung%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Din Tai Fung (Lincoln Square)</a></div><div class="k">Xiao long bao and Taiwanese dumplings and noodles.</div><div class="x">Share noodles and buns; reserve or expect a wait.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Cielo%20Cocina%20Mexicana%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Cielo Cocina Mexicana</a></div><div class="k">Made-in-house Mexican plates near downtown Bellevue.</div><div class="x">Family sit-down with shareable plates.</div></div><div class=tl>Treats</div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Molly%20Moon%27s%20Homemade%20Ice%20Cream%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Molly Moon&#x27;s Homemade Ice Cream (downtown Bellevue)</a></div><div class="k">Scratch-made scoops near Downtown Park.</div><div class="x">Opens noon; a treat walk near Downtown Park.</div></div><div class="fr"><div class="h"><a href="https://www.google.com/maps/search/?api=1&amp;query=Yezi%20Coconut%20Dessert%2C%20Bellevue%2C%20WA" target="_blank" rel="noopener noreferrer">Yezi Coconut Dessert (Bellevue Square)</a></div><div class="k">Coconut desserts and jar puddings inside Bellevue Square.</div><div class="x">Good non-scoop dessert inside the mall.</div></div></div></details>
+</article></div>
+<div class="rs"><p class="done" id="alldone" hidden>All cleared.</p><button type="button" id="showc" hidden>Show cleared (<span id="nc">0</span>)</button></div>
+<h2>Nap conflicts</h2><section class="panel"><ul class="lst"><li>Trinity Tree Farm Santa is Sat 10–noon (fits the morning). Sunday&#x27;s 11–1 slot runs into nap, so go right at 11.</li><li>Cougar Mountain Zoo&#x27;s Santa takes a break 1–1:30; go at 10:30 to finish before nap.</li><li>Gingerbread workshop: take the Sat 10 AM session; the 2–4 PM session overlaps nap.</li><li>Snowflake Lane starts at 7 PM; eat early and leave right after if the 2-year-old is fading.</li></ul></section>
+<h2>Also worth a look</h2><section class="panel"><div class="dt" style="padding:12px 0"><ul class=lst><li>Northwest Railway Museum Santa Train (North Pole Limited) runs Sat–Sun but is fully booked; Yuletide Express is Fridays Dec 4, 11 and 18 ($30)</li><li>Visit Santa at Redmond Town Center (Sat Nov 28, 11 AM–7 PM; reservations recommended)</li><li>Snoqualmie Tribe Artisans Holiday Pop-Up Bazaar at Snoqualmie Casino (Sat Nov 28, 10 AM–7 PM)</li><li>Historically Hip Author Fair in downtown Issaquah (Sun Nov 29, noon–3, 628 Front St N)</li><li>Coming up: Christmas Creek Santa Nights Dec 3–4 and 11; Kelsey Creek Holiday Barn Lighting Dec 5; Redmond Lights from Dec 5; Snoqualmie tree lighting Dec 5</li></ul></div></section>
+<details class="src" id="sources"><summary>Where these come from<span class="q">52 sources · 6 new</span></summary><div class="dt"><div class="sg"><div class="st2">Family events</div><div><a href="https://www.lakesammamishrefuge.org/upcoming-events" target="_blank" rel="noopener noreferrer">Lake Sammamish Partnership events</a> <span class="nw2">New</span> · <a href="https://redmondbeat.beehiiv.com/" target="_blank" rel="noopener noreferrer">Redmond Beat (weekly Redmond events newsletter)</a> <span class="nw2">New</span> · <a href="https://business.snovalley.org/events/" target="_blank" rel="noopener noreferrer">SnoValley Chamber of Commerce events</a> <span class="nw2">New</span> · <a href="https://www.visitbellevue.com/media/newsroom-feed/post/bellevue-holiday-events-2026/" target="_blank" rel="noopener noreferrer">Visit Bellevue holiday events</a> <span class="nw2">New</span> · <a href="https://www.bellevuedowntown.com/" target="_blank" rel="noopener noreferrer">Bellevue Downtown Association events</a> · <a href="https://www.bigfootkidsbookfestival.com/" target="_blank" rel="noopener noreferrer">Bigfoot Kids&#x27; Book Festival</a> · <a href="https://www.churchontheridge.org/halloween/" target="_blank" rel="noopener noreferrer">Church on the Ridge Happiest Halloween</a> · <a href="https://downtownissaquah.com/events/" target="_blank" rel="noopener noreferrer">Downtown Issaquah Association events</a> · <a href="https://www.eastsidecalendar.com/" target="_blank" rel="noopener noreferrer">Eastside Family Calendar</a> · <a href="https://seattle.kidsoutandabout.com/" target="_blank" rel="noopener noreferrer">Kids Out and About Seattle</a> · <a href="https://the-eastside.macaronikid.com/" target="_blank" rel="noopener noreferrer">Macaroni KID Eastside (Redmond–Kirkland–Bothell–Woodinville)</a> · <a href="https://snoqualmievalley.macaronikid.com/" target="_blank" rel="noopener noreferrer">Macaroni KID Snoqualmie Valley–Issaquah–Sammamish</a> · <a href="https://tix.northbendtheatre.com/" target="_blank" rel="noopener noreferrer">North Bend Theatre</a> · <a href="https://www.parentmap.com/calendar/" target="_blank" rel="noopener noreferrer">ParentMap calendar</a> · <a href="https://www.seattleastro.org/" target="_blank" rel="noopener noreferrer">Seattle Astronomical Society public star parties</a> · <a href="https://www.seattleschild.com/" target="_blank" rel="noopener noreferrer">Seattle&#x27;s Child</a> · <a href="https://www.valleyrecord.com/" target="_blank" rel="noopener noreferrer">Snoqualmie Valley Record community calendar</a> · <a href="https://bellevuecollection.com/" target="_blank" rel="noopener noreferrer">The Bellevue Collection events</a> · <a href="https://www.visitissaquahwa.com/events/" target="_blank" rel="noopener noreferrer">Visit Issaquah events</a></div></div><div class="sg"><div class="st2">City/parks calendar</div><div><a href="https://www.discovernorthbend.com/calendar.aspx" target="_blank" rel="noopener noreferrer">Discover North Bend (Visitors Bureau calendar)</a> <span class="nw2">New</span> · <a href="https://bellevuewa.gov/city-government/departments/parks/activity-guide" target="_blank" rel="noopener noreferrer">Bellevue Parks activity guide</a> · <a href="https://www.issaquahwa.gov/calendar.aspx" target="_blank" rel="noopener noreferrer">City of Issaquah calendar</a> · <a href="https://www.northbendwa.gov/Calendar.aspx" target="_blank" rel="noopener noreferrer">City of North Bend calendar</a> · <a href="https://www.redmond.gov/calendar.aspx" target="_blank" rel="noopener noreferrer">City of Redmond calendar</a> · <a href="https://www.sammamish.us/news/events/" target="_blank" rel="noopener noreferrer">City of Sammamish community events</a> · <a href="https://www.snoqualmiewa.gov/Calendar.aspx" target="_blank" rel="noopener noreferrer">City of Snoqualmie calendar</a> · <a href="https://kingcounty.gov/en/dept/dnrp/nature-recreation/parks-recreation/king-county-parks" target="_blank" rel="noopener noreferrer">King County Parks</a> · <a href="https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Juanita-Bay-Park" target="_blank" rel="noopener noreferrer">Kirkland Parks (Juanita Bay Park)</a> · <a href="https://bellevuewa.gov/city-government/departments/parks/nature-and-environment/visitor-centers-environmental-programs/mercer-slough-environmental-education-center" target="_blank" rel="noopener noreferrer">Mercer Slough Environmental Education Center</a> · <a href="https://www.siviewpark.org/" target="_blank" rel="noopener noreferrer">Si View Metro Parks (Si View Community Center)</a></div></div><div class="sg"><div class="st2">Farm</div><div><a href="https://www.trinitytreefarm.com/christmas-tree-farm" target="_blank" rel="noopener noreferrer">Trinity Tree Farm</a> <span class="nw2">New</span> · <a href="https://21acres.org/events/" target="_blank" rel="noopener noreferrer">21 Acres</a> · <a href="https://events.carnationfarms.org/events/" target="_blank" rel="noopener noreferrer">Carnation Farms events</a> · <a href="https://fallcityfarms.com/" target="_blank" rel="noopener noreferrer">Fall City Farms</a> · <a href="https://www.jubileefarm.org/" target="_blank" rel="noopener noreferrer">Jubilee Farm</a> · <a href="https://www.oxbow.org/" target="_blank" rel="noopener noreferrer">Oxbow Farm &amp; Conservation Center</a> · <a href="https://remlingerfarms.com/" target="_blank" rel="noopener noreferrer">Remlinger Farms</a> · <a href="https://redbarnfarm.com/" target="_blank" rel="noopener noreferrer">The Red Barn Farm</a></div></div><div class="sg"><div class="st2">Library</div><div><a href="https://kcls.org/events/" target="_blank" rel="noopener noreferrer">KCLS events</a> · <a href="https://kcls.org/locations/snoqualmie/" target="_blank" rel="noopener noreferrer">KCLS Snoqualmie Library</a></div></div><div class="sg"><div class="st2">Museum</div><div><a href="https://www.cougarmountainzoo.org/events-at-the-zoo/" target="_blank" rel="noopener noreferrer">Cougar Mountain Zoo events</a> · <a href="https://www.issaquahfish.org/" target="_blank" rel="noopener noreferrer">Friends of the Issaquah Salmon Hatchery (FISH)</a> · <a href="https://www.kidsquestmuseum.org/" target="_blank" rel="noopener noreferrer">KidsQuest Children&#x27;s Museum</a> · <a href="https://trainmuseum.org/" target="_blank" rel="noopener noreferrer">Northwest Railway Museum</a> · <a href="https://snoqualmievalleymuseum.org/" target="_blank" rel="noopener noreferrer">Snoqualmie Valley Historical Museum</a></div></div><div class="sg"><div class="st2">Events platform</div><div><a href="https://www.eventbrite.com/d/wa--snoqualmie/kids--events/" target="_blank" rel="noopener noreferrer">Eventbrite (Snoqualmie kids events)</a> · <a href="https://luma.com/seattle" target="_blank" rel="noopener noreferrer">Luma (Seattle)</a></div></div><div class="sg"><div class="st2">Trail info</div><div><a href="https://www.evergreenmtb.org/" target="_blank" rel="noopener noreferrer">Evergreen Mountain Bike Alliance events</a> · <a href="https://www.fs.usda.gov/r06/mbs" target="_blank" rel="noopener noreferrer">Mt. Baker-Snoqualmie National Forest</a> · <a href="https://parks.wa.gov/find-parks/state-parks/olallie-state-park" target="_blank" rel="noopener noreferrer">Washington State Parks: Olallie</a> · <a href="https://www.wta.org/" target="_blank" rel="noopener noreferrer">Washington Trails Association (WTA)</a></div></div><div class="sg"><div class="st2">Food reviews</div><div><a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Google Maps</a></div></div></div></details>
+<footer class="ft">More Good Days · <a href="../archive.html">Archive</a> · 2026-11-28</footer>
+</div>
+<div id="how" class="sheet" role="dialog" aria-modal="true" aria-labelledby="how-h" data-sms="+16282909234" hidden><div class="sheet-bg" data-close="1"></div><div class="sheet-card"><div class="sheet-top"><h2 id="how-h">How we pick</h2><button type="button" class="sheet-x" data-close="1" aria-label="Close How we pick">✕</button></div><p class="hx">Every pick works for a 4- and a 2-year-old and is timed around the 1–3 PM nap. Real food is always close by, from family restaurants to breweries with food trucks and room to play. Verified local events come first, then tried-and-true favorites.</p><a href="#sources" class="hs-src" id="how-src">Where these come from →</a><div class="hk"><div class="kl" id="k-drive">Drive</div><div class="seg" role="radiogroup" aria-labelledby="k-drive" data-k="drive"><button type="button" role="radio" data-v="Close" aria-checked="true" tabindex="0">Close</button><button type="button" role="radio" data-v="Medium" aria-checked="false" tabindex="-1">Medium</button><button type="button" role="radio" data-v="Farther" aria-checked="false" tabindex="-1">Farther</button></div></div><div class="hk"><div class="kl" id="k-vibe">Vibe</div><div class="seg" role="radiogroup" aria-labelledby="k-vibe" data-k="vibe"><button type="button" role="radio" data-v="Calm" aria-checked="false" tabindex="-1">Calm</button><button type="button" role="radio" data-v="Mix" aria-checked="true" tabindex="0">Mix</button><button type="button" role="radio" data-v="Adventurous" aria-checked="false" tabindex="-1">Adventurous</button></div></div><div class="hk"><div class="kl" id="k-lean">Indoor / outdoor</div><div class="seg" role="radiogroup" aria-labelledby="k-lean" data-k="lean"><button type="button" role="radio" data-v="Indoor" aria-checked="false" tabindex="-1">Indoor</button><button type="button" role="radio" data-v="Mix" aria-checked="true" tabindex="0">Mix</button><button type="button" role="radio" data-v="Outdoor" aria-checked="false" tabindex="-1">Outdoor</button></div></div><div class="hk"><label for="how-also">Anything else?</label><input id="how-also" type="text" maxlength="140" placeholder="e.g. more train stuff" autocomplete="off" enterkeyhint="done"></div><button type="button" class="save" id="how-save">Save</button><p class="hsaved" id="how-saved" role="status" aria-live="polite"></p></div></div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden><span id="tmsg">Cleared</span><button type="button" id="undo" aria-label="Undo">Undo</button></div>
+<script>window.WEEKEND_DATE="2026-11-28";
+(function(){
+var WD=(window.WEEKEND_DATE||location.pathname),KEY='weekend-cleared:'+WD,HKEY='weekend-hearts:'+WD;
+function load(k){try{var v=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(v)?v.map(String):[]}catch(e){return []}}
+function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var cards=[].slice.call(document.querySelectorAll('article.cd'));
+cards.forEach(function(c,i){c.dataset.o=i});
+function card(k){for(var i=0;i<cards.length;i++)if(cards[i].dataset.k===k)return cards[i];return null}
+function name(k){var c=card(k),a=c&&c.querySelector('h3 a');return a?a.textContent:''}
+// clear-state: stable slug ids (migrate old card-number entries)
+var cleared=load(KEY).map(function(x){if(card(x))return x;if(/^\d+$/.test(x)){var c=document.getElementById('idea-'+x);return c?c.dataset.k:null}return null}).filter(Boolean);
+var hearts=load(HKEY).filter(function(k){return card(k)});
+cleared=cleared.filter(function(k,i){return cleared.indexOf(k)===i&&hearts.indexOf(k)<0});  // a favorite is never cleared
+function save(){put(KEY,cleared)}function saveH(){put(HKEY,hearts)}
+save();
+var favs=document.getElementById('favs'),plist=document.getElementById('plist');
+function refresh(){
+  var vis=function(c){return !c.hidden};
+  var rest=[].slice.call(plist.children).filter(vis).length,nf=favs.children.length;
+  var left=document.getElementById('left');if(left)left.textContent=rest;
+  document.getElementById('favh').hidden=!nf;
+  document.getElementById('plans').hidden=nf>0&&rest===0&&!cleared.length;
+  document.getElementById('alldone').hidden=(rest+nf)>0;
+  var b=document.getElementById('showc');document.getElementById('nc').textContent=cleared.length;b.hidden=!cleared.length;
+}
+function collapse(el){
+  el.style.height=el.offsetHeight+'px';el.classList.add('anim');el.offsetHeight;
+  el.classList.add('gone');el.style.height='0px';
+  setTimeout(function(){el.hidden=true;el.classList.remove('anim','gone');el.style.height='';refresh()},400);
+}
+function expand(el){
+  el.hidden=false;el.classList.add('anim','gone');el.style.height='0px';el.offsetHeight;
+  el.classList.remove('gone');el.style.height=el.scrollHeight+'px';
+  setTimeout(function(){el.classList.remove('anim');el.style.height=''},400);
+}
+var toastT,undoFn=null;
+function toast(msg,fn){
+  var t=document.getElementById('toast');undoFn=fn||null;
+  document.getElementById('tmsg').textContent=msg;document.getElementById('undo').hidden=!fn;
+  t.hidden=false;clearTimeout(toastT);toastT=setTimeout(function(){t.hidden=true;undoFn=null},5000);
+}
+function clear(k){
+  if(cleared.indexOf(k)>=0||hearts.indexOf(k)>=0)return;
+  cleared.push(k);save();collapse(card(k));toast('Cleared '+name(k),function(){restore(k)});
+}
+function restore(k){
+  var i=cleared.indexOf(k);if(i<0)return;
+  cleared.splice(i,1);save();expand(card(k));refresh();
+}
+// ---- hearts: favorites float to the top (in hearted order); unheart returns a card to its original spot
+function place(k){
+  var c=card(k),fav=hearts.indexOf(k)>=0,b=c.querySelector('.hrt');
+  c.classList.toggle('fav',fav);b.setAttribute('aria-pressed',fav?'true':'false');
+  b.setAttribute('aria-label',(fav?'Unfavorite ':'Favorite ')+name(k));
+  if(fav){favs.appendChild(c)}else{
+    var o=+c.dataset.o,next=null;
+    [].slice.call(plist.children).some(function(x){if(+x.dataset.o>o){next=x;return true}});
+    plist.insertBefore(c,next);
+  }
+}
+function heart(k,on){
+  var i=hearts.indexOf(k);
+  if(on&&i<0){hearts.push(k);var ci=cleared.indexOf(k);if(ci>=0){cleared.splice(ci,1);save()}}
+  else if(!on&&i>=0){hearts.splice(i,1)}else return;
+  saveH();place(k);refresh();
+}
+cards.forEach(function(c){
+  var k=c.dataset.k;
+  c.querySelector('.hrt').addEventListener('click',function(ev){
+    ev.stopPropagation();disarm();var on=hearts.indexOf(k)<0;heart(k,on);
+    toast(on?'Added to Your favorites':'Removed from favorites',function(){heart(k,!on)});
+  });
+});
+// initial state (no animation)
+hearts.forEach(place);
+cleared.forEach(function(k){card(k).hidden=true});refresh();
+document.getElementById('undo').addEventListener('click',function(){
+  var f=undoFn;undoFn=null;document.getElementById('toast').hidden=true;if(f)f();
+});
+document.getElementById('showc').addEventListener('click',function(){cleared.slice().forEach(restore)});
+
+// ---- card ✕ : two-step
+var armed=null,armT;
+function disarm(){if(!armed)return;armed.querySelector('.cx-q').hidden=true;armed.querySelector('.cx-x').hidden=false;armed.parentNode.classList.remove('arm');armed=null;clearTimeout(armT)}
+document.querySelectorAll('.cx').forEach(function(cx){
+  cx.querySelector('.cx-x').addEventListener('click',function(ev){
+    ev.stopPropagation();disarm();armed=cx;cx.parentNode.classList.add('arm');
+    cx.querySelector('.cx-x').hidden=true;cx.querySelector('.cx-q').hidden=false;cx.querySelector('.cx-no').focus({preventScroll:true});
+    armT=setTimeout(disarm,4000);
+  });
+  cx.querySelector('.cx-no').addEventListener('click',function(ev){ev.stopPropagation();disarm()});
+  cx.querySelector('.cx-yes').addEventListener('click',function(ev){ev.stopPropagation();var k=cx.dataset.k;disarm();clear(k)});
+});
+document.addEventListener('click',function(ev){if(armed&&!armed.contains(ev.target))disarm()},true);
+
+// ---- How we pick sheet (gear): 3 knobs + free text, saved on this phone, Save opens a prefilled text
+var how=document.getElementById('how'),gear=document.getElementById('gear'),PK='mgd-prefs';
+if(how&&gear){
+  var prefs={};try{prefs=JSON.parse(localStorage.getItem(PK)||'{}')||{}}catch(e){}
+  var segs=how.querySelectorAll('.seg'),also=document.getElementById('how-also'),msg=document.getElementById('how-saved');
+  var pick=function(seg,btn){seg.querySelectorAll('button').forEach(function(b){var on=b===btn;b.setAttribute('aria-checked',on?'true':'false');b.tabIndex=on?0:-1})};
+  segs.forEach(function(seg){
+    var bs=[].slice.call(seg.querySelectorAll('button')),cur=bs.filter(function(b){return b.dataset.v===prefs[seg.dataset.k]})[0]||bs.filter(function(b){return b.getAttribute('aria-checked')==='true'})[0]||bs[0];
+    pick(seg,cur);
+    bs.forEach(function(b,i){
+      b.addEventListener('click',function(){pick(seg,b)});
+      b.addEventListener('keydown',function(ev){var d=ev.key==='ArrowRight'||ev.key==='ArrowDown'?1:ev.key==='ArrowLeft'||ev.key==='ArrowUp'?-1:0;if(!d)return;ev.preventDefault();var n=bs[(i+d+bs.length)%bs.length];pick(seg,n);n.focus()});
+    });
+  });
+  if(prefs.also)also.value=prefs.also;
+  var val=function(k){var b=how.querySelector('.seg[data-k="'+k+'"] [aria-checked="true"]');return b?b.dataset.v:''};
+  document.getElementById('how-save').addEventListener('click',function(){
+    var p={drive:val('drive'),vibe:val('vibe'),lean:val('lean'),also:also.value.trim().slice(0,140),saved:new Date().toISOString()};
+    try{localStorage.setItem(PK,JSON.stringify(p))}catch(e){}
+    var t='Good Days settings: Drive='+p.drive+', Vibe='+p.vibe+', Lean='+p.lean+(p.also?', Also: '+p.also:'');
+    var url='sms:'+how.dataset.sms+'?&body='+encodeURIComponent(t);
+    msg.textContent='Saved ✓ Opening Messages to send it to us.';
+    (window.mgdOpenSms||function(u){location.href=u})(url);
+  });
+  var openHow=function(){msg.textContent='';how.hidden=false;document.body.style.overflow='hidden';how.querySelector('.sheet-x').focus({preventScroll:true})};
+  var closeHow=function(){how.hidden=true;document.body.style.overflow='';if(location.hash==='#how')history.replaceState(null,'',location.pathname+location.search);gear.focus({preventScroll:true})};
+  gear.addEventListener('click',openHow);
+  how.querySelectorAll('[data-close]').forEach(function(x){x.addEventListener('click',closeHow)});
+  document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!how.hidden)closeHow()});
+  document.getElementById('how-src').addEventListener('click',function(ev){
+    ev.preventDefault();closeHow();var d=document.getElementById('sources');
+    if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'})}
+  });
+  if(location.hash==='#how')openHow();
+}
+
+})();
+</script>
+</body>
+</html>
