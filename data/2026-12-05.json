@@ -1,0 +1,868 @@
+{
+  "meta": {
+    "title": "Weekend Adventures — Dec 5–6",
+    "subtitle": "From Crest View · ages 4 & 2",
+    "greeting": "Hi —",
+    "intro": "Ten family-friendly picks for Sat–Sun December 5–6, 2026, near Snoqualmie, for a 4-year-old and a 2-year-old. It's tree-lighting weekend, including our own in downtown Snoqualmie. Drive times are from 6715 Crest View Ave SE.",
+    "deep_pass_note": "Research run Wed Dec 2: Saturday looks dry and cloudy in the low 40s, so stack it — Santa at Trinity or a tree at Christmas Creek in the morning, then Snoqualmie Winter Lights (tree at 5:30) after nap. Sunday has light showers (about 20% morning, 30% afternoon): Santa at Issaquah's Shell station or the falls in the morning; Garden d'Lights runs rain or shine. Saturday-only: Winter Lights, Kelsey Creek Barn Lighting, Redmond Lights kickoff, North Bend Holly Days.",
+    "footer": "Weekly digests land Wednesday evenings.",
+    "signoff": "Reply if you want a pure indoor Sunday plan."
+  },
+  "weather": [],
+  "ideas": [
+    {
+      "name": "Snoqualmie Winter Lights + first Winter Market",
+      "town": "Historic Downtown Snoqualmie (Railroad Park)",
+      "hook": "Our own town's tree lighting: Santa arrives at 5:30 for the countdown, kids' choirs on stage, cookie decorating, free face painting and cocoa. The new Winter Market runs noon–6 along Railroad Ave.",
+      "tags": [
+        "seasonal",
+        "free",
+        "local"
+      ],
+      "drive": "~10 min via Snoqualmie Pkwy / SR 202",
+      "time_block": "Sat 3–6 (market 12–6)",
+      "cost": "Free",
+      "outing_length": "~1.5–2 hrs",
+      "hours_detail": "Saturday Dec 5 only. Winter Market noon–6 PM in Historic Downtown Snoqualmie; Winter Lights 3–6 PM at Railroad Park, 7971 Railroad Ave SE. Tree lighting with Santa at 5:30 PM; Santa stays in the gazebo until about 6:15.",
+      "hours_short": "Sat 3–6",
+      "why": "The best pick of the weekend and ten minutes from home. Come after nap around 3:30, decorate a cookie and drop a letter in Santa's mailbox, see the tree light at 5:30, then walk to dinner on Railroad Ave. Saturday looks dry and in the low 40s.",
+      "rain_backup": "Saturday looks dry; the shops and restaurants are steps away if it turns.",
+      "food_area": "Downtown Snoqualmie (Railroad Ave)",
+      "suggested": {
+        "part": "Afternoon",
+        "duration": "~1.5–2 hrs"
+      },
+      "good_to_know": {
+        "parking": "Free; the City posts a parking map on the Winter Lights page.",
+        "bring": "Letters for Santa's mailbox. Bring your own camera for photos in the gazebo.",
+        "hours_note": "Saturday only. Cookie decorating by Chickadee Bakeshop, face painting inside Art Major Studio, cocoa from the Downtown Church. Restaurants fill up: the City suggests booking dinner.",
+        "link": "https://snoqualmiewa.gov/927/Snoqualmie-Winter-Lights",
+        "link_label": "Snoqualmie Winter Lights"
+      },
+      "restaurants": [
+        {
+          "name": "South Fork (North Bend)",
+          "known_for": "Café, bar and beer garden off I-90 Exit 32 with a scratch kitchen, kids' menu, 20 PNW taps and espresso.",
+          "praise": "",
+          "kid_note": "Kids' play area, covered sandbox and open fields; heated covered tent if it rains. Open 8 AM–9 PM (closed Tuesdays), weekend brunch until 1. Walk-ins only.",
+          "is_treat": false,
+          "address": "14303 436th Ave SE, North Bend, WA 98045"
+        },
+        {
+          "name": "Snoqualmie Falls Brewery",
+          "known_for": "Small independent brewery since 1997 in historic downtown Snoqualmie, with a full kitchen and a kids' menu.",
+          "praise": "",
+          "kid_note": "Kids' menu (grilled cheese, Uncrustables, mac & cheese bites). Sit-down only, no play area. Sat noon–9, Sun noon–8.",
+          "is_treat": false,
+          "address": "8032 Falls Ave SE, Snoqualmie, WA 98065"
+        },
+        {
+          "name": "Sigillo Cellars (Snoqualmie)",
+          "known_for": "Snoqualmie winery and kitchen on Railroad Ave.",
+          "praise": "",
+          "kid_note": "Kids of any age welcome (they count toward the party size and stay seated with you). No play area. Sat noon–10, Sun noon–5.",
+          "is_treat": false,
+          "address": "8086 Railroad Ave SE, Snoqualmie, WA 98065"
+        },
+        {
+          "name": "Copperstone Family Spaghetti",
+          "known_for": "Casual family Italian pasta/pizza.",
+          "praise": "",
+          "kid_note": "Short walk from the Snoqualmie Depot; booths and kids' options.",
+          "is_treat": false
+        },
+        {
+          "name": "Chickadee Bakeshop",
+          "known_for": "Downtown Snoqualmie bakery (doing the cookie decorating at Winter Lights).",
+          "praise": "",
+          "kid_note": "Fri–Sat 8–6, Sun 8–4:30. Pastries for a morning snack or a cookie after the tree.",
+          "is_treat": true
+        },
+        {
+          "name": "Snoqualmie Ice Cream",
+          "known_for": "Local scoop-shop flavors (German Chocolate Cake, Mukilteo Mudd, honey lavender) at 8102 Railroad Ave SE — rebuilt/reopened after the 2024 fire.",
+          "praise": "",
+          "kid_note": "Opens around noon on weekends; an easy treat after the Snoqualmie return.",
+          "is_treat": true
+        }
+      ],
+      "num": 1
+    },
+    {
+      "name": "Santa at Trinity Tree Farm",
+      "town": "Issaquah (May Valley)",
+      "hook": "Free Santa photos by the fire pits Saturday 10–noon and Sunday 11–1, plus a 1955 fire engine, a log cabin gift shop and a weekend café.",
+      "tags": [
+        "seasonal",
+        "outdoor"
+      ],
+      "drive": "~30 min via I-90 W / May Valley Rd",
+      "time_block": "Sat–Sun 8–5",
+      "cost": "Free to visit; Santa photos free (bring your own camera). U-cut trees from about $80; pink-tag trees from $10",
+      "outing_length": "~1–1.5 hrs",
+      "hours_detail": "Farm open Sat Dec 5 and Sun Dec 6, 8 AM–5 PM. Santa Sat 10 AM–noon and Sun 11 AM–1 PM. 14237 228th Ave SE, Issaquah.",
+      "hours_short": "Sat–Sun 8–5",
+      "why": "Last weekend's best morning repeats: free Santa, fire pits and rows of trees to run through. Saturday 10 is the cleanest fit before nap and before the Winter Lights in the afternoon.",
+      "rain_backup": "Mostly outdoors; the gift shop and fire pits help. Better Saturday than showery Sunday afternoon.",
+      "food_area": "On the farm + Issaquah",
+      "suggested": {
+        "part": "Morning",
+        "duration": "~1–1.5 hrs"
+      },
+      "good_to_know": {
+        "parking": "",
+        "bring": "Your own camera for Santa (no paid photos). Cash, Visa or Mastercard only. Saws and twine are provided.",
+        "hours_note": "Santa is Sat 10–noon and Sun 11–1 only. Pre-tagged trees must be cut and bought by Mon Dec 7.",
+        "link": "https://www.trinitytreefarm.com/christmas-tree-farm",
+        "link_label": "Trinity Tree Farm season info"
+      },
+      "restaurants": [
+        {
+          "name": "Trinity Holiday Café (on the farm)",
+          "known_for": "Breakfast, lunch and a full espresso bar from Tall Chef catering on weekends.",
+          "praise": "",
+          "kid_note": "Easiest lunch before nap without moving the car; take-and-bake pot pies for dinner.",
+          "is_treat": false
+        },
+        {
+          "name": "Formula Brewing",
+          "known_for": "Issaquah brewpub with a full food menu, near Gilman Blvd.",
+          "praise": "",
+          "kid_note": "Kids welcome inside and out (supervised). Sat 11:30–10, Sun 11:30–9.",
+          "is_treat": false,
+          "address": "1875 NW Poplar Way, Issaquah, WA 98027"
+        },
+        {
+          "name": "Levitate Gastropub",
+          "known_for": "Front Street gastropub with weekend brunch.",
+          "praise": "",
+          "kid_note": "Weekend brunch 10–2 with Nutella or PB&J crêpes for kids.",
+          "is_treat": false,
+          "address": "185 Front St N, Issaquah, WA 98027"
+        },
+        {
+          "name": "Flying Pie Pizzeria",
+          "known_for": "Downtown Issaquah pizza by the pie.",
+          "praise": "",
+          "kid_note": "Easy shared pies for an early lunch or dinner.",
+          "is_treat": false,
+          "address": "30 Front St S, Issaquah, WA 98027"
+        },
+        {
+          "name": "South Fork (North Bend)",
+          "known_for": "Café, bar and beer garden off I-90 Exit 32 with a scratch kitchen, kids' menu, 20 PNW taps and espresso.",
+          "praise": "",
+          "kid_note": "Kids' play area, covered sandbox and open fields; heated covered tent if it rains. Open 8 AM–9 PM (closed Tuesdays), weekend brunch until 1. Walk-ins only.",
+          "is_treat": false,
+          "address": "14303 436th Ave SE, North Bend, WA 98045"
+        },
+        {
+          "name": "Boehm's Candies",
+          "known_for": "Issaquah's old-school chocolate shop.",
+          "praise": "",
+          "kid_note": "A chocolate stop on the way home.",
+          "is_treat": true,
+          "address": "255 NE Gilman Blvd, Issaquah, WA 98027"
+        }
+      ],
+      "num": 2
+    },
+    {
+      "name": "Christmas Creek Tree Farm",
+      "town": "North Bend (Exit 34)",
+      "hook": "The Valley's biggest choose-and-cut farm, 15 minutes away: rows of trees to explore, fire pits and the gift shop.",
+      "tags": [
+        "seasonal",
+        "local",
+        "outdoor"
+      ],
+      "drive": "~15–20 min via I-90 E (Exit 34)",
+      "time_block": "Sat 9–4, Sun 10–4",
+      "cost": "Free to visit; trees priced by size",
+      "outing_length": "~1–1.5 hrs",
+      "hours_detail": "Open Sat Dec 5, 9 AM–4 PM and Sun Dec 6, 10 AM–4 PM, no appointment. Next open Dec 12–13, 10–4, or until sold out. 15515 468th Ave SE, North Bend.",
+      "hours_short": "Sat 9–4, Sun 10–4",
+      "why": "The closest tree farm to home and the easiest tree errand: a short morning, then lunch at South Fork where the kids can play in the sandbox.",
+      "rain_backup": "Mostly outdoors; gift shop and fire pits to warm up.",
+      "food_area": "North Bend / Exit 31–34",
+      "suggested": {
+        "part": "Morning",
+        "duration": "~1–1.5 hrs"
+      },
+      "good_to_know": {
+        "parking": "",
+        "bring": "Saws and twine are provided.",
+        "hours_note": "Sunday opens at 10, not 9. Only two more December weekends, and it closes once trees sell out. Santa Nights are separate ticketed evenings (Fri Dec 4 sold out).",
+        "link": "https://www.christmascreektreefarm.com/",
+        "link_label": "Christmas Creek Tree Farm"
+      },
+      "restaurants": [
+        {
+          "name": "South Fork (North Bend)",
+          "known_for": "Café, bar and beer garden off I-90 Exit 32 with a scratch kitchen, kids' menu, 20 PNW taps and espresso.",
+          "praise": "",
+          "kid_note": "Kids' play area, covered sandbox and open fields; heated covered tent if it rains. Open 8 AM–9 PM (closed Tuesdays), weekend brunch until 1. Walk-ins only.",
+          "is_treat": false,
+          "address": "14303 436th Ave SE, North Bend, WA 98045"
+        },
+        {
+          "name": "Twede's Cafe",
+          "known_for": "The Twin Peaks diner for cherry pie, coffee and big breakfasts.",
+          "praise": "",
+          "kid_note": "Booths and all-day breakfast; pie doubles as dessert.",
+          "is_treat": false
+        },
+        {
+          "name": "Cascadia Pizza Co.",
+          "known_for": "Handmade thin-crust pies from a downtown North Bend trailer.",
+          "praise": "",
+          "kid_note": "Fast hot food to take home after the farm.",
+          "is_treat": false
+        },
+        {
+          "name": "Sigillo Cellars (Snoqualmie)",
+          "known_for": "Snoqualmie winery and kitchen on Railroad Ave.",
+          "praise": "",
+          "kid_note": "Kids of any age welcome (they count toward the party size and stay seated with you). No play area. Sat noon–10, Sun noon–5.",
+          "is_treat": false,
+          "address": "8086 Railroad Ave SE, Snoqualmie, WA 98065"
+        },
+        {
+          "name": "Scott's Dairy Freeze",
+          "known_for": "North Bend burger and soft-serve stand.",
+          "praise": "",
+          "kid_note": "Soft-serve to get muddy boots back in the car.",
+          "is_treat": true
+        },
+        {
+          "name": "Friends & Co Ice Cream",
+          "known_for": "Indoor scoop shop in downtown North Bend.",
+          "praise": "",
+          "kid_note": "Indoor scoops if it's cold; Sat opens noon.",
+          "is_treat": true
+        }
+      ],
+      "num": 3
+    },
+    {
+      "name": "Holiday Barn Lighting at Kelsey Creek Farm",
+      "town": "Bellevue",
+      "hook": "Carols, sheep dressed in lights, a visit from Santa and a countdown to light the barns, plus the once-a-year chance to go inside the barn and watch the animals eat dinner.",
+      "tags": [
+        "seasonal",
+        "free",
+        "outdoor"
+      ],
+      "drive": "~25–30 min via I-90 W / I-405 N",
+      "time_block": "Sat 5–6:30",
+      "cost": "Free admission and parking; tickets for some activities sold on site",
+      "outing_length": "~1–1.5 hrs",
+      "hours_detail": "Saturday Dec 5, 5–6:30 PM. Kelsey Creek Farm, 410 130th Pl SE, Bellevue. Crafts, cocoa, photos with the farm animals and the decorated log cabin.",
+      "hours_short": "Sat 5–6:30",
+      "why": "Farm animals at toddler height, in the dark, under barn lights — and it's short and over by 6:30. Pick this or Snoqualmie's tree lighting for Saturday evening; Kelsey Creek is the more animal-focused one.",
+      "rain_backup": "Saturday evening looks dry; the barn part is indoors.",
+      "food_area": "Bellevue (Spring District / downtown)",
+      "suggested": {
+        "part": "Afternoon",
+        "duration": "~1–1.5 hrs"
+      },
+      "good_to_know": {
+        "parking": "Small main lot fills; extra street parking in the neighborhood and at International School, 445 128th Ave SE.",
+        "bring": "Cash or card for the coffee and cocoa cart and some on-site activities.",
+        "hours_note": "Saturday only, 5–6:30.",
+        "link": "https://bellevuewa.gov/city-government/departments/parks/community-centers/kelsey-creek-farm/events/holiday-barn-lighting",
+        "link_label": "Holiday Barn Lighting"
+      },
+      "restaurants": [
+        {
+          "name": "Bellevue Brewing (Spring District)",
+          "known_for": "Spring District brewpub with pub fare and a big outdoor beer garden.",
+          "praise": "",
+          "kid_note": "Kid friendly: under-21s allowed in the restaurant and patio (not the bar). Opens 11:30; Sat to 10, Sun to 9. 4 hrs free garage parking.",
+          "is_treat": false,
+          "address": "12190 NE District Way, Bellevue, WA 98005"
+        },
+        {
+          "name": "Din Tai Fung (Lincoln Square)",
+          "known_for": "Xiao long bao and Taiwanese dumplings and noodles.",
+          "praise": "",
+          "kid_note": "Share noodles and buns; reserve or expect a wait.",
+          "is_treat": false
+        },
+        {
+          "name": "Cielo Cocina Mexicana",
+          "known_for": "Made-in-house Mexican plates near downtown Bellevue.",
+          "praise": "",
+          "kid_note": "Family sit-down with shareable plates.",
+          "is_treat": false
+        },
+        {
+          "name": "Molly Moon's Homemade Ice Cream (downtown Bellevue)",
+          "known_for": "Scratch-made scoops near Downtown Park.",
+          "praise": "",
+          "kid_note": "Opens noon; a treat walk near Downtown Park.",
+          "is_treat": true
+        },
+        {
+          "name": "Yezi Coconut Dessert (Bellevue Square)",
+          "known_for": "Coconut desserts and jar puddings inside Bellevue Square.",
+          "praise": "",
+          "kid_note": "Good non-scoop dessert inside the mall.",
+          "is_treat": true
+        }
+      ],
+      "num": 4
+    },
+    {
+      "name": "Redmond Lights kickoff",
+      "town": "Redmond (Downtown Park)",
+      "hook": "Redmond's month of light art opens with a luminary trail, machine-made \"snow\" every half hour, free crafts, a children's choir and a Family Lights Promenade at 6:30.",
+      "tags": [
+        "seasonal",
+        "free"
+      ],
+      "drive": "~30–35 min via SR 202 or I-90 W / I-405 N",
+      "time_block": "Sat 4–8",
+      "cost": "Free",
+      "outing_length": "~1–1.5 hrs",
+      "hours_detail": "Kickoff Saturday Dec 5, 4–8 PM at Downtown Park, 16101 Redmond Way. Confetti Children's Choir 5:25; Kids Light Fashion Show 6–6:30; Family Lights Promenade 6:30–7. The light art stays up nightly 4–8 PM through Jan 4.",
+      "hours_short": "Sat 4–8",
+      "why": "Fake snow every 30 minutes is pure magic for a 2- and 4-year-old. Arrive right at 4 after nap, catch a snowfall and a craft, walk the luminary trail, and be at dinner by 5:30.",
+      "rain_backup": "Outdoors; Saturday looks dry. Redmond Town Center is next door.",
+      "food_area": "Downtown Redmond",
+      "suggested": {
+        "part": "Afternoon",
+        "duration": "~1–1.5 hrs"
+      },
+      "good_to_know": {
+        "parking": "Free parking at Redmond Town Center, with shuttles every 20 minutes to Downtown Park during the kickoff. Light rail Downtown Redmond station is under 10 minutes' walk.",
+        "bring": "Anything that lights up for the promenade.",
+        "hours_note": "The Kids Light Fashion Show is full (registration closed).",
+        "link": "https://www.redmond.gov/1139/Redmond-Lights",
+        "link_label": "Redmond Lights"
+      },
+      "restaurants": [
+        {
+          "name": "Postdoc Brewing (Redmond)",
+          "known_for": "Redmond taproom with daily food trucks, non-alcoholic drinks and games.",
+          "praise": "",
+          "kid_note": "Kids welcome (\"Bring everyone!\"). Sat 11–10 with Impeckable Chicken truck from 1 PM; Sun 11–8 with Silver Spork from noon. Outside food OK.",
+          "is_treat": false,
+          "address": "17625 NE 65th St Suite 100, Redmond, WA 98052"
+        },
+        {
+          "name": "Spark Pizza",
+          "rating": "4.6",
+          "reviews": "1,734",
+          "known_for": "Wood-fired pies and salads at an independently owned spot near downtown Redmond.",
+          "praise": "Blistered crust, inventive toppings, and warm service.",
+          "kid_note": "Sat opens at noon; share a pie for an early lunch or dinner.",
+          "is_treat": false
+        },
+        {
+          "name": "Pomegranate Bistro",
+          "rating": "4.3",
+          "reviews": "1,913",
+          "known_for": "Southern-leaning American comfort food in a roomy, family-friendly café.",
+          "praise": "Kids’ meals, hash browns, brunch plates, and attentive staff.",
+          "kid_note": "High chairs and roomy tables for a proper sit-down lunch.",
+          "is_treat": false
+        },
+        {
+          "name": "Molly Moon’s Homemade Ice Cream (downtown Redmond)",
+          "rating": "4.5",
+          "reviews": "2,575",
+          "known_for": "Scratch-made scoops and fresh waffle cones.",
+          "praise": "Creamy seasonal flavors and friendly scoop staff.",
+          "kid_note": "Opens at noon; a scoop stop in downtown Redmond on the way home.",
+          "is_treat": true
+        },
+        {
+          "name": "The British Pantry",
+          "rating": "4.6",
+          "reviews": "1,197",
+          "known_for": "English bakery counters, pasties, fish & chips, and afternoon tea in a cozy shop near downtown Redmond.",
+          "praise": "Pastries, speedy cheerful service, and a calm vibe.",
+          "kid_note": "Bakery treat stop; easier than a long sit-down.",
+          "is_treat": true
+        }
+      ],
+      "num": 5
+    },
+    {
+      "name": "Holly Days tree lighting + free \"Elf\" in North Bend",
+      "town": "Downtown North Bend",
+      "hook": "North Bend's tree lighting moves to E North Bend Way this year: fireside s'mores, cocoa, crafts, free Santa photos at Mastrogiannis, and a free showing of Elf at the North Bend Theatre at 3.",
+      "tags": [
+        "seasonal",
+        "free",
+        "local"
+      ],
+      "drive": "~15 min via I-90 E (Exit 31)",
+      "time_block": "Sat 5–8 (Elf 3 PM)",
+      "cost": "Free",
+      "outing_length": "~1 hr",
+      "hours_detail": "Saturday Dec 5, 5–8 PM at 247 E North Bend Way (next to Rio Bravo). Tree lighting with the mayor at 7 PM. Free Elf at North Bend Theatre at 3 PM.",
+      "hours_short": "Sat 5–8",
+      "why": "Close to home with s'mores and free Santa photos. The tree lights at 7, late for the 2-year-old, so treat the s'mores and Santa as the main event and leave early if needed. The 3 PM Elf is a cozy after-nap option for Mia.",
+      "rain_backup": "Saturday looks dry; the theatre is indoors.",
+      "food_area": "North Bend",
+      "suggested": {
+        "part": "Afternoon",
+        "duration": "~1 hr"
+      },
+      "good_to_know": {
+        "parking": "No paid parking or shuttle. Free lots: the Park and Ride on the south side of W North Bend Way across from Sydney Ave, angle parking on 2nd St and SE Orchard Dr. The E North Bend Way Park and Ride and part of E McClellan St are closed.",
+        "bring": "",
+        "hours_note": "Tree lighting 7 PM; Santa photos are at Mastrogiannis.",
+        "link": "https://discovernorthbend.com/m/calendar/event/detail/2010",
+        "link_label": "Holly Days details"
+      },
+      "restaurants": [
+        {
+          "name": "South Fork (North Bend)",
+          "known_for": "Café, bar and beer garden off I-90 Exit 32 with a scratch kitchen, kids' menu, 20 PNW taps and espresso.",
+          "praise": "",
+          "kid_note": "Kids' play area, covered sandbox and open fields; heated covered tent if it rains. Open 8 AM–9 PM (closed Tuesdays), weekend brunch until 1. Walk-ins only.",
+          "is_treat": false,
+          "address": "14303 436th Ave SE, North Bend, WA 98045"
+        },
+        {
+          "name": "Twede's Cafe",
+          "known_for": "The Twin Peaks diner for cherry pie, coffee and big breakfasts.",
+          "praise": "",
+          "kid_note": "Booths and all-day breakfast; pie doubles as dessert.",
+          "is_treat": false
+        },
+        {
+          "name": "Rio Bravo",
+          "rating": "4.6",
+          "reviews": "1,564",
+          "known_for": "Casual Mexican tacos/enchiladas with patio seating.",
+          "praise": "Salsa, portions, and family vibe after I-90 adventures.",
+          "kid_note": "Marked good-for-kids; patio helps shake off wet boots.",
+          "is_treat": false
+        },
+        {
+          "name": "Cascadia Pizza Co.",
+          "known_for": "Handmade thin-crust pies from a downtown North Bend trailer.",
+          "praise": "",
+          "kid_note": "Fast hot food to take home after the farm.",
+          "is_treat": false
+        },
+        {
+          "name": "Sigillo Cellars (Snoqualmie)",
+          "known_for": "Snoqualmie winery and kitchen on Railroad Ave.",
+          "praise": "",
+          "kid_note": "Kids of any age welcome (they count toward the party size and stay seated with you). No play area. Sat noon–10, Sun noon–5.",
+          "is_treat": false,
+          "address": "8086 Railroad Ave SE, Snoqualmie, WA 98065"
+        },
+        {
+          "name": "Scott's Dairy Freeze",
+          "known_for": "North Bend burger and soft-serve stand.",
+          "praise": "",
+          "kid_note": "Soft-serve to get muddy boots back in the car.",
+          "is_treat": true
+        },
+        {
+          "name": "Friends & Co Ice Cream",
+          "known_for": "Indoor scoop shop in downtown North Bend.",
+          "praise": "",
+          "kid_note": "Indoor scoops if it's cold; Sat opens noon.",
+          "is_treat": true
+        }
+      ],
+      "num": 6
+    },
+    {
+      "name": "Issaquah Reindeer Festival at Cougar Mountain Zoo",
+      "town": "Issaquah (Cougar Mountain)",
+      "hook": "Real reindeer at Santa's House and Reindeer Farm, Santa's sleigh for photos, and Santa himself all day.",
+      "tags": [
+        "seasonal",
+        "outdoor"
+      ],
+      "drive": "~25 min via I-90 W (Exit 13)",
+      "time_block": "Sat–Sun 10:30–4",
+      "cost": "Timed-entry tickets about $19.50–$22.50 online (ParentMap); Santa photos need an extra minimum donation",
+      "outing_length": "~1.5 hrs",
+      "hours_detail": "Festival daily Nov 27–Dec 23. Santa 10:30 AM–4 PM with a 1–1:30 break. 19525 SE 54th St, Issaquah.",
+      "hours_short": "Sat–Sun 10:30–4",
+      "why": "Reindeer up close are a big deal for a 4-year-old, and the zoo is small enough for a 2-year-old to walk. Go right at 10:30 and be home for nap.",
+      "rain_backup": "Outdoor zoo; Sunday morning is only a slight shower chance.",
+      "food_area": "Issaquah (Gilman Blvd / downtown)",
+      "suggested": {
+        "part": "Morning",
+        "duration": "~1.5 hrs"
+      },
+      "good_to_know": {
+        "parking": "",
+        "bring": "",
+        "hours_note": "Pre-buy timed tickets online. Santa takes a break 1–1:30.",
+        "link": "https://www.cougarmountainzoo.org/issaquah-reindeer-festival/",
+        "link_label": "Issaquah Reindeer Festival"
+      },
+      "restaurants": [
+        {
+          "name": "Formula Brewing",
+          "known_for": "Issaquah brewpub with a full food menu, near Gilman Blvd.",
+          "praise": "",
+          "kid_note": "Kids welcome inside and out (supervised). Sat 11:30–10, Sun 11:30–9.",
+          "is_treat": false,
+          "address": "1875 NW Poplar Way, Issaquah, WA 98027"
+        },
+        {
+          "name": "Levitate Gastropub",
+          "known_for": "Front Street gastropub with weekend brunch.",
+          "praise": "",
+          "kid_note": "Weekend brunch 10–2 with Nutella or PB&J crêpes for kids.",
+          "is_treat": false,
+          "address": "185 Front St N, Issaquah, WA 98027"
+        },
+        {
+          "name": "Flying Pie Pizzeria",
+          "known_for": "Downtown Issaquah pizza by the pie.",
+          "praise": "",
+          "kid_note": "Easy shared pies for an early lunch or dinner.",
+          "is_treat": false,
+          "address": "30 Front St S, Issaquah, WA 98027"
+        },
+        {
+          "name": "South Fork (North Bend)",
+          "known_for": "Café, bar and beer garden off I-90 Exit 32 with a scratch kitchen, kids' menu, 20 PNW taps and espresso.",
+          "praise": "",
+          "kid_note": "Kids' play area, covered sandbox and open fields; heated covered tent if it rains. Open 8 AM–9 PM (closed Tuesdays), weekend brunch until 1. Walk-ins only.",
+          "is_treat": false,
+          "address": "14303 436th Ave SE, North Bend, WA 98045"
+        },
+        {
+          "name": "Boehm's Candies",
+          "known_for": "Issaquah's old-school chocolate shop.",
+          "praise": "",
+          "kid_note": "A chocolate stop on the way home.",
+          "is_treat": true,
+          "address": "255 NE Gilman Blvd, Issaquah, WA 98027"
+        }
+      ],
+      "num": 7
+    },
+    {
+      "name": "Santa at the Historic Shell Station, downtown Issaquah",
+      "town": "Issaquah (Front St)",
+      "hook": "Santa and Mrs. Claus sit for free photos at the little 1920s Shell station on Front Street, then wander Front Street's shops.",
+      "tags": [
+        "seasonal",
+        "free",
+        "local"
+      ],
+      "drive": "~20 min via I-90 W (Exit 17, Front St)",
+      "time_block": "Sun 11–2",
+      "cost": "Free (bring your own camera)",
+      "outing_length": "~45 min–1 hr",
+      "hours_detail": "Sunday Dec 6, 11 AM–2 PM, Historic Shell Station, 232 Front St N. Also Dec 13 and 20.",
+      "hours_short": "Sun 11–2",
+      "why": "A low-key, free Santa for Sunday morning. Go at 11, then early lunch on Front Street and home for nap before the afternoon showers.",
+      "rain_backup": "Short and close to the car; Sunday morning is the drier half.",
+      "food_area": "Downtown Issaquah",
+      "suggested": {
+        "part": "Morning",
+        "duration": "~45 min–1 hr"
+      },
+      "good_to_know": {
+        "parking": "",
+        "bring": "Your own camera.",
+        "hours_note": "Saturday Dec 5, Santa is at Grange Supply (145 NE Gilman Blvd) 11–2:30 instead, with photos by GlimmerGlass Photography.",
+        "link": "https://downtownissaquah.com/wp-content/uploads/2026/11/DIA-Home-for-the-Holidays-2026-111026.pdf",
+        "link_label": "Downtown Issaquah holiday schedule (PDF)"
+      },
+      "restaurants": [
+        {
+          "name": "Formula Brewing",
+          "known_for": "Issaquah brewpub with a full food menu, near Gilman Blvd.",
+          "praise": "",
+          "kid_note": "Kids welcome inside and out (supervised). Sat 11:30–10, Sun 11:30–9.",
+          "is_treat": false,
+          "address": "1875 NW Poplar Way, Issaquah, WA 98027"
+        },
+        {
+          "name": "Levitate Gastropub",
+          "known_for": "Front Street gastropub with weekend brunch.",
+          "praise": "",
+          "kid_note": "Weekend brunch 10–2 with Nutella or PB&J crêpes for kids.",
+          "is_treat": false,
+          "address": "185 Front St N, Issaquah, WA 98027"
+        },
+        {
+          "name": "Flying Pie Pizzeria",
+          "known_for": "Downtown Issaquah pizza by the pie.",
+          "praise": "",
+          "kid_note": "Easy shared pies for an early lunch or dinner.",
+          "is_treat": false,
+          "address": "30 Front St S, Issaquah, WA 98027"
+        },
+        {
+          "name": "South Fork (North Bend)",
+          "known_for": "Café, bar and beer garden off I-90 Exit 32 with a scratch kitchen, kids' menu, 20 PNW taps and espresso.",
+          "praise": "",
+          "kid_note": "Kids' play area, covered sandbox and open fields; heated covered tent if it rains. Open 8 AM–9 PM (closed Tuesdays), weekend brunch until 1. Walk-ins only.",
+          "is_treat": false,
+          "address": "14303 436th Ave SE, North Bend, WA 98045"
+        },
+        {
+          "name": "Boehm's Candies",
+          "known_for": "Issaquah's old-school chocolate shop.",
+          "praise": "",
+          "kid_note": "A chocolate stop on the way home.",
+          "is_treat": true,
+          "address": "255 NE Gilman Blvd, Issaquah, WA 98027"
+        }
+      ],
+      "num": 8
+    },
+    {
+      "name": "Garden d'Lights",
+      "town": "Bellevue Botanical Garden",
+      "hook": "Half a million lights shaped like flowers, birds, animals and waterfalls along a 3/4-mile garden loop, with live music.",
+      "tags": [
+        "seasonal"
+      ],
+      "drive": "~30 min via I-90 W / I-405 N",
+      "time_block": "Sat–Sun 4:30–9:30",
+      "cost": "$10 per person 11 and up; kids 10 and under free",
+      "outing_length": "~45 min",
+      "hours_detail": "Open nightly Nov 28–Jan 3 (closed Dec 25). General nights first entry 4:30 PM, last entry 9 PM, lights out 9:30. 12001 Main St, Bellevue.",
+      "hours_short": "Sat–Sun 4:30–9:30",
+      "why": "Free for both girls and only 30–45 minutes, so it fits after nap with an early dinner. The Sunday showers are light; it runs in the rain.",
+      "rain_backup": "Open in rain; wear boots for puddles on the gravel paths.",
+      "food_area": "Bellevue (Spring District / downtown)",
+      "suggested": {
+        "part": "Afternoon",
+        "duration": "~45 min"
+      },
+      "good_to_know": {
+        "parking": "Garden lot $5 per car, first come and often full. Free parking at Wilburton Hill Park, 1/4 mile east on Main St.",
+        "bring": "One drink and a small snack per person allowed. Leave pets home.",
+        "hours_note": "Tickets online only, for a half-hour entry window; no gate sales. Cheaper $5 nights are Mon–Thu Dec 7–10.",
+        "link": "https://bellevuebotanical.org/garden-dlights/",
+        "link_label": "Garden d'Lights tickets & info"
+      },
+      "restaurants": [
+        {
+          "name": "Bellevue Brewing (Spring District)",
+          "known_for": "Spring District brewpub with pub fare and a big outdoor beer garden.",
+          "praise": "",
+          "kid_note": "Kid friendly: under-21s allowed in the restaurant and patio (not the bar). Opens 11:30; Sat to 10, Sun to 9. 4 hrs free garage parking.",
+          "is_treat": false,
+          "address": "12190 NE District Way, Bellevue, WA 98005"
+        },
+        {
+          "name": "Din Tai Fung (Lincoln Square)",
+          "known_for": "Xiao long bao and Taiwanese dumplings and noodles.",
+          "praise": "",
+          "kid_note": "Share noodles and buns; reserve or expect a wait.",
+          "is_treat": false
+        },
+        {
+          "name": "Cielo Cocina Mexicana",
+          "known_for": "Made-in-house Mexican plates near downtown Bellevue.",
+          "praise": "",
+          "kid_note": "Family sit-down with shareable plates.",
+          "is_treat": false
+        },
+        {
+          "name": "Molly Moon's Homemade Ice Cream (downtown Bellevue)",
+          "known_for": "Scratch-made scoops near Downtown Park.",
+          "praise": "",
+          "kid_note": "Opens noon; a treat walk near Downtown Park.",
+          "is_treat": true
+        },
+        {
+          "name": "Yezi Coconut Dessert (Bellevue Square)",
+          "known_for": "Coconut desserts and jar puddings inside Bellevue Square.",
+          "praise": "",
+          "kid_note": "Good non-scoop dessert inside the mall.",
+          "is_treat": true
+        }
+      ],
+      "num": 9
+    },
+    {
+      "name": "Snoqualmie Falls upper viewpoints",
+      "town": "Snoqualmie",
+      "hook": "The 270-foot falls from the upper park's observation decks, a short stroll from the lot.",
+      "tags": [
+        "free",
+        "outdoor"
+      ],
+      "drive": "~10 min via SR 202",
+      "time_block": "Daily sunrise–sunset",
+      "cost": "Free (free lot across the street; paid lot $7/hr)",
+      "outing_length": "30–45 min",
+      "hours_detail": "Open sunrise to sunset, 365 days a year.",
+      "hours_short": "Sunrise–sunset",
+      "why": "The no-plan Sunday pick: ten minutes away, flat paths and a big view, then lunch on Railroad Ave or South Fork's sandbox before nap. Pair it with Saturday's Winter Lights to see downtown's decorations by day.",
+      "rain_backup": "Short and close to the car; bring rain jackets.",
+      "food_area": "Downtown Snoqualmie (Railroad Ave)",
+      "suggested": {
+        "part": "Morning",
+        "duration": "30–45 min"
+      },
+      "good_to_know": {
+        "parking": "Free lot across the street, or the paid lot next to the falls ($7 per hour). Keep valuables out of sight.",
+        "bring": "",
+        "hours_note": "",
+        "link": "https://www.snoqualmiefalls.com/visit",
+        "link_label": "Snoqualmie Falls visitor info"
+      },
+      "restaurants": [
+        {
+          "name": "South Fork (North Bend)",
+          "known_for": "Café, bar and beer garden off I-90 Exit 32 with a scratch kitchen, kids' menu, 20 PNW taps and espresso.",
+          "praise": "",
+          "kid_note": "Kids' play area, covered sandbox and open fields; heated covered tent if it rains. Open 8 AM–9 PM (closed Tuesdays), weekend brunch until 1. Walk-ins only.",
+          "is_treat": false,
+          "address": "14303 436th Ave SE, North Bend, WA 98045"
+        },
+        {
+          "name": "Snoqualmie Falls Brewery",
+          "known_for": "Small independent brewery since 1997 in historic downtown Snoqualmie, with a full kitchen and a kids' menu.",
+          "praise": "",
+          "kid_note": "Kids' menu (grilled cheese, Uncrustables, mac & cheese bites). Sit-down only, no play area. Sat noon–9, Sun noon–8.",
+          "is_treat": false,
+          "address": "8032 Falls Ave SE, Snoqualmie, WA 98065"
+        },
+        {
+          "name": "Sigillo Cellars (Snoqualmie)",
+          "known_for": "Snoqualmie winery and kitchen on Railroad Ave.",
+          "praise": "",
+          "kid_note": "Kids of any age welcome (they count toward the party size and stay seated with you). No play area. Sat noon–10, Sun noon–5.",
+          "is_treat": false,
+          "address": "8086 Railroad Ave SE, Snoqualmie, WA 98065"
+        },
+        {
+          "name": "Copperstone Family Spaghetti",
+          "known_for": "Casual family Italian pasta/pizza.",
+          "praise": "",
+          "kid_note": "Short walk from the Snoqualmie Depot; booths and kids' options.",
+          "is_treat": false
+        },
+        {
+          "name": "Chickadee Bakeshop",
+          "known_for": "Downtown Snoqualmie bakery (doing the cookie decorating at Winter Lights).",
+          "praise": "",
+          "kid_note": "Fri–Sat 8–6, Sun 8–4:30. Pastries for a morning snack or a cookie after the tree.",
+          "is_treat": true
+        },
+        {
+          "name": "Snoqualmie Ice Cream",
+          "known_for": "Local scoop-shop flavors (German Chocolate Cake, Mukilteo Mudd, honey lavender) at 8102 Railroad Ave SE — rebuilt/reopened after the 2024 fire.",
+          "praise": "",
+          "kid_note": "Opens around noon on weekends; an easy treat after the Snoqualmie return.",
+          "is_treat": true
+        }
+      ],
+      "num": 10
+    }
+  ],
+  "nap_conflicts": [
+    "Trinity's Sunday Santa runs 11–1; go right at 11 to finish before nap.",
+    "Cougar Mountain Zoo's Santa takes a break 1–1:30; go at 10:30.",
+    "Snoqualmie's tree lights at 5:30 and North Bend's at 7 PM; Snoqualmie is the easier bedtime fit.",
+    "Saturday evening has four lightings at once (Snoqualmie 5:30, Kelsey Creek 5–6:30, Redmond 4–8, North Bend 7). Pick one."
+  ],
+  "filler_bank": [
+    "Snowflake Lane parade at The Bellevue Collection, nightly at 7 PM through Dec 24 (free, about 25 minutes)",
+    "Festival of LEGO Lights at KCLS Fall City Library (Sat Dec 5, 2–7 PM, free, big bricks for little ones)",
+    "Fall City Festival of Lights & Giving Garden (Sat Dec 5, 4–8 PM, lighting at 6)",
+    "Christmas in Carnation at Tolt Commons (Sat Dec 5): Santa's arrival, Santa photos, vendor village and tree lighting; times not posted yet",
+    "Northwest Railway Museum Santa Train (North Pole Limited) is fully booked Dec 5–6",
+    "Coming up: Santa at Mini Treehouse in downtown Snoqualmie Sun Dec 13, 1:30–3; Christmas Creek Cocoa with Claus Fri Dec 11"
+  ],
+  "weather_blocks": {
+    "location": "Snoqualmie, WA 98065",
+    "lat": 47.53,
+    "lon": -121.87,
+    "timezone": "America/Los_Angeles",
+    "source": "Open-Meteo",
+    "weekend": "2026-12-05",
+    "updated": "2026-12-02T19:57-08:00",
+    "updated_label": "Wed Dec 2, 7:57 PM PT",
+    "windows": {
+      "morning": "9 AM–12 PM",
+      "afternoon": "3–7 PM"
+    },
+    "days": [
+      {
+        "date": "2026-12-05",
+        "day": "Saturday",
+        "short": "Sat",
+        "blocks": [
+          {
+            "key": "morning",
+            "label": "Morning",
+            "window": "9 AM–12 PM",
+            "emoji": "☁️",
+            "condition": "Cloudy",
+            "temp_low": 41,
+            "temp_high": 45,
+            "temp_range": "41–45°F",
+            "temp_avg": 43.4,
+            "rain_pct": 1,
+            "precip_in": 0.0,
+            "wind_max_mph": 2
+          },
+          {
+            "key": "afternoon",
+            "label": "Afternoon",
+            "window": "3–7 PM",
+            "emoji": "☁️",
+            "condition": "Cloudy",
+            "temp_low": 39,
+            "temp_high": 44,
+            "temp_range": "39–44°F",
+            "temp_avg": 40.5,
+            "rain_pct": 0,
+            "precip_in": 0.0,
+            "wind_max_mph": 4
+          }
+        ]
+      },
+      {
+        "date": "2026-12-06",
+        "day": "Sunday",
+        "short": "Sun",
+        "blocks": [
+          {
+            "key": "morning",
+            "label": "Morning",
+            "window": "9 AM–12 PM",
+            "emoji": "☁️",
+            "condition": "Cloudy",
+            "temp_low": 38,
+            "temp_high": 45,
+            "temp_range": "38–45°F",
+            "temp_avg": 41.6,
+            "rain_pct": 20,
+            "precip_in": 0.0,
+            "wind_max_mph": 4
+          },
+          {
+            "key": "afternoon",
+            "label": "Afternoon",
+            "window": "3–7 PM",
+            "emoji": "🌦️",
+            "condition": "Showers",
+            "temp_low": 37,
+            "temp_high": 43,
+            "temp_range": "37–43°F",
+            "temp_avg": 39.5,
+            "rain_pct": 32,
+            "precip_in": 0.0,
+            "wind_max_mph": 5
+          }
+        ]
+      }
+    ]
+  }
+}
